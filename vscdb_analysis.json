@@ -1,0 +1,1971 @@
+{
+  "analysis_time": "2026-04-23 07:02:52",
+  "db_path": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\User\\workspaceStorage\\b096a0cb70b9f3ed2c84e12de697ff26\\state.vscdb",
+  "total_records": 67,
+  "records": [
+    {
+      "key": "344604964828025_AI.agent.modeListMap",
+      "raw_value_base64": "{\"0\":[{\"type\":1,\"defaultStatus\":true,\"discount\":\"1\",\"maxUseFlag\":null,\"upgradeFee\":\"\",\"isUnimodal\":false}],\"1\":[{\"type\":1,\"defaultStatus\":true,\"discount\":\"1\",\"maxUseFlag\":null,\"upgradeFee\":\"\",\"isUnimodal\":false}]}",
+      "decoded_value": {
+        "0": [
+          {
+            "type": 1,
+            "defaultStatus": true,
+            "discount": "1",
+            "maxUseFlag": null,
+            "upgradeFee": "",
+            "isUnimodal": false
+          }
+        ],
+        "1": [
+          {
+            "type": 1,
+            "defaultStatus": true,
+            "discount": "1",
+            "maxUseFlag": null,
+            "upgradeFee": "",
+            "isUnimodal": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "344604964828025_AI.agent.plan.mode.map",
+      "raw_value_base64": "{\"69e942b269e3880c0907ff64\":false}",
+      "decoded_value": {
+        "69e942b269e3880c0907ff64": false
+      }
+    },
+    {
+      "key": "344604964828025_AI.agent.spec.mode.map",
+      "raw_value_base64": "{\"69e942b269e3880c0907ff64\":false}",
+      "decoded_value": {
+        "69e942b269e3880c0907ff64": false
+      }
+    },
+    {
+      "key": "344604964828025_ai-chat:sessionRelation:globalModeMap",
+      "raw_value_base64": "{\"solo_coder\":0}",
+      "decoded_value": {
+        "solo_coder": 0
+      }
+    },
+    {
+      "key": "344604964828025_ai-chat:sessionRelation:globalModelMap",
+      "raw_value_base64": "{\"solo_coder\":\"1_-_Seed-Code-DogFooding\"}",
+      "decoded_value": {
+        "solo_coder": "1_-_Seed-Code-DogFooding"
+      }
+    },
+    {
+      "key": "344604964828025_ai-chat:sessionRelation:modeMap",
+      "raw_value_base64": "{\"69e942b269e3880c0907ff64\":{\"solo_coder\":0}}",
+      "decoded_value": {
+        "69e942b269e3880c0907ff64": {
+          "solo_coder": 0
+        }
+      }
+    },
+    {
+      "key": "344604964828025_ai-chat:sessionRelation:modelMap",
+      "raw_value_base64": "{\"69e942b269e3880c0907ff64\":{\"solo_coder\":\"1_-_Seed-Code-DogFooding\"}}",
+      "decoded_value": {
+        "69e942b269e3880c0907ff64": {
+          "solo_coder": "1_-_Seed-Code-DogFooding"
+        }
+      }
+    },
+    {
+      "key": "344604964828025_ai-chat:sessionRelation:planModeMap",
+      "raw_value_base64": "{\"69e942b269e3880c0907ff64\":false}",
+      "decoded_value": {
+        "69e942b269e3880c0907ff64": false
+      }
+    },
+    {
+      "key": "344604964828025_ai-chat:sessionRelation:specModeMap",
+      "raw_value_base64": "{\"69e942b269e3880c0907ff64\":false}",
+      "decoded_value": {
+        "69e942b269e3880c0907ff64": false
+      }
+    },
+    {
+      "key": "ChatStore",
+      "raw_value_base64": "{\"state\":{\"turnsHeight\":{\"69e9460664105f2db01948ce-67\":134,\"69e947f864105f2db01948d1-668\":58,\"69e947f864105f2db01948d1-870\":381,\"69e947f864105f2db01948d1-1224\":419,\"69e947f864105f2db01948d1-1664\":153,\"69e9485664105f2db01948d2-295\":191,\"69e948d964105f2db01948d3-772\":39,\"69e948d964105f2db01948d3-1375\":134,\"69e948d964105f2db01948d3-1561\":39,\"69e94acc64105f2db01948d6-1673\":39,\"69e94b2a64105f2db01948d8-727\":77,\"69e94b5164105f2db01948d9-347\":58,\"69e94b5164105f2db01948d9-417\":96,\"69e94b5164105f2db01948d9-529\":77,\"69e94b5164105f2db01948d9-597\":58,\"69e94b5164105f2db01948d9-1387\":77,\"69e94c0a64105f2db01948da-57\":96,\"69e94c0a64105f2db01948da-165\":305,\"69e94c0a64105f2db01948da-720\":96,\"69e94c0a64105f2db01948da-842\":77,\"69e94c0a64105f2db01948da-917\":77,\"69e94c0a64105f2db01948da-1206\":229,\"69e94f5c64105f2db01948dc-468\":77,\"69e94f5c64105f2db01948dc-454\":77,\"69e94f5c64105f2db01948dc-2840\":77,\"69e9509164105f2db01948dd-62\":134,\"69e9509164105f2db01948dd-463\":134,\"69e9509164105f2db01948dd-1821\":115,\"69e9509164105f2db01948dd-2803\":134,\"69e9509164105f2db01948dd-120\":134,\"69e9509164105f2db01948dd-437\":134,\"69e9509164105f2db01948dd-1344\":115,\"69e9509164105f2db01948dd-2617\":134,\"69e9509164105f2db01948dd-3541\":77,\"69e9511a64105f2db01948de-1423\":134,\"69e9511a64105f2db01948de-64\":39,\"69e9511a64105f2db01948de-124\":58,\"69e9511a64105f2db01948de-860\":134,\"69e9511a64105f2db01948de-584\":39,\"69e9511a64105f2db01948de-645\":58,\"69e9511a64105f2db01948de-791\":134,\"69e951d164105f2db01948df-87\":115,\"69e951d164105f2db01948df-305\":362,\"69e951d164105f2db01948df-629\":153,\"69e951d164105f2db01948df-893\":362,\"69e951d164105f2db01948df-2328\":362,\"69e951d164105f2db01948df-715\":210,\"69e951d164105f2db01948df-1082\":362},\"turnsIsExpand\":{},\"diffCodeBlockStatus\":{}},\"version\":0}",
+      "decoded_value": {
+        "state": {
+          "turnsHeight": {
+            "69e9460664105f2db01948ce-67": 134,
+            "69e947f864105f2db01948d1-668": 58,
+            "69e947f864105f2db01948d1-870": 381,
+            "69e947f864105f2db01948d1-1224": 419,
+            "69e947f864105f2db01948d1-1664": 153,
+            "69e9485664105f2db01948d2-295": 191,
+            "69e948d964105f2db01948d3-772": 39,
+            "69e948d964105f2db01948d3-1375": 134,
+            "69e948d964105f2db01948d3-1561": 39,
+            "69e94acc64105f2db01948d6-1673": 39,
+            "69e94b2a64105f2db01948d8-727": 77,
+            "69e94b5164105f2db01948d9-347": 58,
+            "69e94b5164105f2db01948d9-417": 96,
+            "69e94b5164105f2db01948d9-529": 77,
+            "69e94b5164105f2db01948d9-597": 58,
+            "69e94b5164105f2db01948d9-1387": 77,
+            "69e94c0a64105f2db01948da-57": 96,
+            "69e94c0a64105f2db01948da-165": 305,
+            "69e94c0a64105f2db01948da-720": 96,
+            "69e94c0a64105f2db01948da-842": 77,
+            "69e94c0a64105f2db01948da-917": 77,
+            "69e94c0a64105f2db01948da-1206": 229,
+            "69e94f5c64105f2db01948dc-468": 77,
+            "69e94f5c64105f2db01948dc-454": 77,
+            "69e94f5c64105f2db01948dc-2840": 77,
+            "69e9509164105f2db01948dd-62": 134,
+            "69e9509164105f2db01948dd-463": 134,
+            "69e9509164105f2db01948dd-1821": 115,
+            "69e9509164105f2db01948dd-2803": 134,
+            "69e9509164105f2db01948dd-120": 134,
+            "69e9509164105f2db01948dd-437": 134,
+            "69e9509164105f2db01948dd-1344": 115,
+            "69e9509164105f2db01948dd-2617": 134,
+            "69e9509164105f2db01948dd-3541": 77,
+            "69e9511a64105f2db01948de-1423": 134,
+            "69e9511a64105f2db01948de-64": 39,
+            "69e9511a64105f2db01948de-124": 58,
+            "69e9511a64105f2db01948de-860": 134,
+            "69e9511a64105f2db01948de-584": 39,
+            "69e9511a64105f2db01948de-645": 58,
+            "69e9511a64105f2db01948de-791": 134,
+            "69e951d164105f2db01948df-87": 115,
+            "69e951d164105f2db01948df-305": 362,
+            "69e951d164105f2db01948df-629": 153,
+            "69e951d164105f2db01948df-893": 362,
+            "69e951d164105f2db01948df-2328": 362,
+            "69e951d164105f2db01948df-715": 210,
+            "69e951d164105f2db01948df-1082": 362
+          },
+          "turnsIsExpand": {},
+          "diffCodeBlockStatus": {}
+        },
+        "version": 0
+      }
+    },
+    {
+      "key": "FastApplyStore",
+      "raw_value_base64": "{\"state\":{\"needResendTaskIdList\":[],\"taskResponseList\":{}},\"version\":0}",
+      "decoded_value": {
+        "state": {
+          "needResendTaskIdList": [],
+          "taskResponseList": {}
+        },
+        "version": 0
+      }
+    },
+    {
+      "key": "__$__isNewStorageMarker",
+      "raw_value_base64": "true",
+      "decoded_value": "true"
+    },
+    {
+      "key": "__$__targetStorageMarker",
+      "raw_value_base64": "{\"icube-modules-preview\":1,\"workbench.explorer.views.state\":1,\"workbench.view.search.state\":1,\"workbench.scm.views.state\":1,\"workbench.panel.markers\":1,\"workbench.panel.output\":1,\"terminal\":1,\"workbench.panel.icube.aiChatSidebar\":1,\"workbench.activity.viewletsWorkspaceState\":1,\"workbench.panel.viewContainersWorkspaceState\":1,\"workbench.auxiliarybar.viewContainersWorkspaceState\":1,\"workbench.auxiliarybar.activepanelid\":1,\"soloTabBarData:v2\":1,\"workbench.explorer.treeViewState\":1,\"workbench.view.trae.remote.state\":1,\"need_enable_limit_index_ckg\":1,\"need_refresh_ckg\":1,\"debug.selectedroot\":1,\"output.activechannel\":1,\"workbench.view.debug.state\":1,\"chat.ChatSessionStore.index\":1,\"chatHistoryNeedToBeMigrated-344604964828025\":1,\"workbench.icubeSoloModeAI.followAIStatus\":0,\"workbench.panel.repl\":1,\"debug.uxstate\":1,\"FastApplyStore\":1,\"memento/icube-ai-agent-storage\":1,\"344604964828025_ai-chat:sessionRelation:planModeMap\":1,\"344604964828025_ai-chat:sessionRelation:specModeMap\":1,\"344604964828025_AI.agent.modeListMap\":1,\"icube-ai-agent-storage-input-history-query\":1,\"terminal.integrated.layoutInfo\":1,\"trae.workbench.logsHome\":1,\"terminal.integrated.environmentVariableCollectionsV2\":1,\"vscode.git\":1,\"memento/workbench.editorParts\":0,\"workbench.view.explorer.numberOfVisibleViews\":1,\"workbench.panel.icube.aiChatSidebar.numberOfVisibleViews\":1,\"chat.customModes\":1,\"comments.continueOnComments\":0,\"icube_session_agent_map\":1,\"currentAgentData_344604964828025\":1,\"344604964828025_ai-chat:sessionRelation:modeMap\":1,\"344604964828025_ai-chat:sessionRelation:globalModeMap\":1,\"344604964828025_ai-chat:sessionRelation:modelMap\":1,\"344604964828025_ai-chat:sessionRelation:globalModelMap\":1,\"terminal.numberOfVisibleViews\":1,\"workbench.editor.languageDetectionOpenedLanguages.workspace\":1,\"memento/workbench.parts.editor\":0,\"history.entries\":1,\"memento/workbench.editors.files.textFileEditor\":1,\"workbench.compositebar.builtinPanelWorkStatus\":1,\"icube-ai-agent-storage-input-history\":1,\"344604964828025_AI.agent.plan.mode.map\":1,\"344604964828025_AI.agent.spec.mode.map\":1,\"ChatStore\":1,\"ms-python.python\":1,\"workbench.view.extension.test.state\":1,\"ms-python.debugpy\":1,\"ms-python.vscode-python-envs\":1,\"scm:view:visibleRepositories\":1,\"workbench.sidebar.activeviewletid\":1,\"workbench.view.extensions.state\":1,\"workbench.view.extensions.numberOfVisibleViews\":1,\"memento/workbench.view.extensions\":1}",
+      "decoded_value": {
+        "icube-modules-preview": 1,
+        "workbench.explorer.views.state": 1,
+        "workbench.view.search.state": 1,
+        "workbench.scm.views.state": 1,
+        "workbench.panel.markers": 1,
+        "workbench.panel.output": 1,
+        "terminal": 1,
+        "workbench.panel.icube.aiChatSidebar": 1,
+        "workbench.activity.viewletsWorkspaceState": 1,
+        "workbench.panel.viewContainersWorkspaceState": 1,
+        "workbench.auxiliarybar.viewContainersWorkspaceState": 1,
+        "workbench.auxiliarybar.activepanelid": 1,
+        "soloTabBarData:v2": 1,
+        "workbench.explorer.treeViewState": 1,
+        "workbench.view.trae.remote.state": 1,
+        "need_enable_limit_index_ckg": 1,
+        "need_refresh_ckg": 1,
+        "debug.selectedroot": 1,
+        "output.activechannel": 1,
+        "workbench.view.debug.state": 1,
+        "chat.ChatSessionStore.index": 1,
+        "chatHistoryNeedToBeMigrated-344604964828025": 1,
+        "workbench.icubeSoloModeAI.followAIStatus": 0,
+        "workbench.panel.repl": 1,
+        "debug.uxstate": 1,
+        "FastApplyStore": 1,
+        "memento/icube-ai-agent-storage": 1,
+        "344604964828025_ai-chat:sessionRelation:planModeMap": 1,
+        "344604964828025_ai-chat:sessionRelation:specModeMap": 1,
+        "344604964828025_AI.agent.modeListMap": 1,
+        "icube-ai-agent-storage-input-history-query": 1,
+        "terminal.integrated.layoutInfo": 1,
+        "trae.workbench.logsHome": 1,
+        "terminal.integrated.environmentVariableCollectionsV2": 1,
+        "vscode.git": 1,
+        "memento/workbench.editorParts": 0,
+        "workbench.view.explorer.numberOfVisibleViews": 1,
+        "workbench.panel.icube.aiChatSidebar.numberOfVisibleViews": 1,
+        "chat.customModes": 1,
+        "comments.continueOnComments": 0,
+        "icube_session_agent_map": 1,
+        "currentAgentData_344604964828025": 1,
+        "344604964828025_ai-chat:sessionRelation:modeMap": 1,
+        "344604964828025_ai-chat:sessionRelation:globalModeMap": 1,
+        "344604964828025_ai-chat:sessionRelation:modelMap": 1,
+        "344604964828025_ai-chat:sessionRelation:globalModelMap": 1,
+        "terminal.numberOfVisibleViews": 1,
+        "workbench.editor.languageDetectionOpenedLanguages.workspace": 1,
+        "memento/workbench.parts.editor": 0,
+        "history.entries": 1,
+        "memento/workbench.editors.files.textFileEditor": 1,
+        "workbench.compositebar.builtinPanelWorkStatus": 1,
+        "icube-ai-agent-storage-input-history": 1,
+        "344604964828025_AI.agent.plan.mode.map": 1,
+        "344604964828025_AI.agent.spec.mode.map": 1,
+        "ChatStore": 1,
+        "ms-python.python": 1,
+        "workbench.view.extension.test.state": 1,
+        "ms-python.debugpy": 1,
+        "ms-python.vscode-python-envs": 1,
+        "scm:view:visibleRepositories": 1,
+        "workbench.sidebar.activeviewletid": 1,
+        "workbench.view.extensions.state": 1,
+        "workbench.view.extensions.numberOfVisibleViews": 1,
+        "memento/workbench.view.extensions": 1
+      }
+    },
+    {
+      "key": "chat.ChatSessionStore.index",
+      "raw_value_base64": "{\"version\":1,\"entries\":{}}",
+      "decoded_value": {
+        "version": 1,
+        "entries": {}
+      }
+    },
+    {
+      "key": "chat.customModes",
+      "raw_value_base64": "[]",
+      "decoded_value": "[]"
+    },
+    {
+      "key": "chatHistoryNeedToBeMigrated-344604964828025",
+      "raw_value_base64": "[]",
+      "decoded_value": "[]"
+    },
+    {
+      "key": "comments.continueOnComments",
+      "raw_value_base64": "[]",
+      "decoded_value": "[]"
+    },
+    {
+      "key": "currentAgentData_344604964828025",
+      "raw_value_base64": "{\"agent_id\":\"solo_coder\",\"user_id\":\"344604964828025\",\"name\":\"SOLO Coder\",\"unique_name\":\"solo_coder\",\"prompt\":\"\",\"type\":\"solo_coder\",\"description\":\"解决复杂的编程问题\",\"built_in_tool_list\":[{\"value\":\"readonly\"},{\"value\":\"edit\"},{\"value\":\"terminal\"},{\"value\":\"preview\"},{\"value\":\"web_search\"}],\"mcp_list\":[{\"name\":\"mcp.config.usrlocalmcp.Chrome DevTools MCP\",\"type_\":\"Whitelist\",\"disabled_tools\":[]},{\"name\":\"mcp.config.usrlocalmcp.gitee\",\"type_\":\"Whitelist\",\"disabled_tools\":[]},{\"name\":\"mcp.config.usrlocalmcp.aindreyway\",\"type_\":\"Whitelist\",\"disabled_tools\":[]},{\"name\":\"mcp.config.usrlocalmcp.context7\",\"type_\":\"Whitelist\",\"disabled_tools\":[]},{\"name\":\"mcp.config.usrlocalmcp.windows-cli\",\"type_\":\"Whitelist\",\"disabled_tools\":[]},{\"name\":\"mcp.config.usrlocalmcp.hotnews\",\"type_\":\"Whitelist\",\"disabled_tools\":[]}],\"avatar_id\":null,\"created_at\":1776839314,\"updated_at\":1776839314,\"members\":[\"search\"],\"can_be_sub_agent\":false,\"is_enterprise\":false,\"enterprise_agent_id\":null,\"enterprise_user_id\":null,\"enterprise_tenant_id\":null,\"enterprise_version\":null}",
+      "decoded_value": {
+        "agent_id": "solo_coder",
+        "user_id": "344604964828025",
+        "name": "SOLO Coder",
+        "unique_name": "solo_coder",
+        "prompt": "",
+        "type": "solo_coder",
+        "description": "解决复杂的编程问题",
+        "built_in_tool_list": [
+          {
+            "value": "readonly"
+          },
+          {
+            "value": "edit"
+          },
+          {
+            "value": "terminal"
+          },
+          {
+            "value": "preview"
+          },
+          {
+            "value": "web_search"
+          }
+        ],
+        "mcp_list": [
+          {
+            "name": "mcp.config.usrlocalmcp.Chrome DevTools MCP",
+            "type_": "Whitelist",
+            "disabled_tools": []
+          },
+          {
+            "name": "mcp.config.usrlocalmcp.gitee",
+            "type_": "Whitelist",
+            "disabled_tools": []
+          },
+          {
+            "name": "mcp.config.usrlocalmcp.aindreyway",
+            "type_": "Whitelist",
+            "disabled_tools": []
+          },
+          {
+            "name": "mcp.config.usrlocalmcp.context7",
+            "type_": "Whitelist",
+            "disabled_tools": []
+          },
+          {
+            "name": "mcp.config.usrlocalmcp.windows-cli",
+            "type_": "Whitelist",
+            "disabled_tools": []
+          },
+          {
+            "name": "mcp.config.usrlocalmcp.hotnews",
+            "type_": "Whitelist",
+            "disabled_tools": []
+          }
+        ],
+        "avatar_id": null,
+        "created_at": 1776839314,
+        "updated_at": 1776839314,
+        "members": [
+          "search"
+        ],
+        "can_be_sub_agent": false,
+        "is_enterprise": false,
+        "enterprise_agent_id": null,
+        "enterprise_user_id": null,
+        "enterprise_tenant_id": null,
+        "enterprise_version": null
+      }
+    },
+    {
+      "key": "debug.selectedroot",
+      "raw_value_base64": "file:///c%3A/project/yimia/coding/project/.vscode/launch.json",
+      "decoded_value": "file:///c%3A/project/yimia/coding/project/.vscode/launch.json"
+    },
+    {
+      "key": "debug.uxstate",
+      "raw_value_base64": "simple",
+      "decoded_value": "simple"
+    },
+    {
+      "key": "history.entries",
+      "raw_value_base64": "[{\"editor\":{\"resource\":\"file:///c%3A/project/yimia/coding/project/latest_session_ids.json\",\"forceFile\":true,\"options\":{\"override\":\"default\"}}},{\"editor\":{\"resource\":\"file:///c%3A/project/yimia/coding/project/.trae/rules/solo-session-id.md\",\"forceFile\":true,\"options\":{\"override\":\"default\"}}},{\"editor\":{\"resource\":\"file:///c%3A/project/yimia/coding/project/.trae/rules/github-pr.md\",\"forceFile\":true,\"options\":{\"override\":\"default\"}}},{\"editor\":{\"resource\":\"file:///c%3A/Users/ai88/AppData/Roaming/Trae%20CN/Local%20State\",\"forceFile\":true,\"options\":{\"override\":\"default\"}}}]",
+      "decoded_value": [
+        {
+          "editor": {
+            "resource": "file:///c%3A/project/yimia/coding/project/latest_session_ids.json",
+            "forceFile": true,
+            "options": {
+              "override": "default"
+            }
+          }
+        },
+        {
+          "editor": {
+            "resource": "file:///c%3A/project/yimia/coding/project/.trae/rules/solo-session-id.md",
+            "forceFile": true,
+            "options": {
+              "override": "default"
+            }
+          }
+        },
+        {
+          "editor": {
+            "resource": "file:///c%3A/project/yimia/coding/project/.trae/rules/github-pr.md",
+            "forceFile": true,
+            "options": {
+              "override": "default"
+            }
+          }
+        },
+        {
+          "editor": {
+            "resource": "file:///c%3A/Users/ai88/AppData/Roaming/Trae%20CN/Local%20State",
+            "forceFile": true,
+            "options": {
+              "override": "default"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "icube-ai-agent-storage-input-history",
+      "raw_value_base64": "[{\"inputText\":\"现在是solo模式，每一次对话结束，要把TRAE的SOLO SESSION ID也要输出\",\"parsedQuery\":[\"现在是solo模式，每一次对话结束，要把TRAE的SOLO SESSION ID也要输出 \"],\"multiMedia\":[]},{\"inputText\":\"能不能从TRAE的C:\\\\Users\\\\ai88\\\\AppData\\\\Local\\\\Programs\\\\Trae CN目录中找到对应的SESSIONID   .344604964828025:4f610184104c996af887588be5eab820_69e942b269e3880c0907ff64.69e9449b69e3880c0907ff68.69e9449964105f2db01948cd:Trae CN.T(2026/4/23 05:58:51)\",\"parsedQuery\":[\"能不能从TRAE的C:\\\\Users\\\\ai88\\\\AppData\\\\Local\\\\Programs\\\\Trae CN目录中找到对应的SESSIONID   .344604964828025:4f610184104c996af887588be5eab820_69e942b269e3880c0907ff64.69e9449b69e3880c0907ff68.69e9449964105f2db01948cd:Trae CN.T(2026/4/23 05:58:51)\"],\"multiMedia\":[]},{\"inputText\":\"这次的SESSION ID是多少\",\"parsedQuery\":[\"这次的SESSION ID是多少\"],\"multiMedia\":[]},{\"inputText\":\"LevelDB是什么，能不能直接打开看\",\"parsedQuery\":[\"LevelDB是什么，能不能直接打开看\"],\"multiMedia\":[]},{\"inputText\":\"有进行COMMIT操作了吗？规则 写了，你没有操作。要如何写\",\"parsedQuery\":[\"有进行COMMIT操作了吗？规则 写了，你没有操作。要如何写\"],\"multiMedia\":[]},{\"inputText\":\"C:\\\\Users\\\\ai88\\\\AppData\\\\Roaming\\\\Trae CN\\\\Session Storage\\\\   写个程序 来看下\",\"parsedQuery\":[\"C:\\\\Users\\\\ai88\\\\AppData\\\\Roaming\\\\Trae CN\\\\Session Storage\\\\   写个程序 来看下\"],\"multiMedia\":[]},{\"inputText\":\"git这个规则 ，修改：\\n如果仓库不存在，则自动进行init操作\\n把检查是事有文件变更需求去掉\",\"parsedQuery\":[\"git这个规则 ，修改：\",\"\\n\",\"如果仓库不存在，则自动进行init操作\",\"\\n\",\"把检查是事有文件变更需求去掉\"],\"multiMedia\":[]},{\"inputText\":\"输出一个最新的在LDB中的数据\",\"parsedQuery\":[\"输出一个最新的在LDB中的数据\"],\"multiMedia\":[]},{\"inputText\":\"那你看一下。找最新的时间。就是机器当前的时间前一点\",\"parsedQuery\":[\"那你看一下。找最新的时间。就是机器当前的时间前一点\"],\"multiMedia\":[]},{\"inputText\":\"现在是6:24,应该显示这附近的呀\",\"parsedQuery\":[\"现在是6:24,应该显示这附近的呀\"],\"multiMedia\":[]},{\"inputText\":\"最新的那条里详细的信息说一下\",\"parsedQuery\":[\"最新的那条里详细的信息说一下\"],\"multiMedia\":[]},{\"inputText\":\"为什么GIT的规则同有触发\",\"parsedQuery\":[\"为什么GIT的规则同有触发\"],\"multiMedia\":[]},{\"inputText\":\"github的规则要修改\\n确保git status\\n结果: fatal: not a git repository时，要进行 git init操作\",\"parsedQuery\":[\"github的规则要修改\",\"\\n\",\"确保git status\",\"\\n\",\"结果: fatal: not a git repository时，要进行 git init操作\"],\"multiMedia\":[]},{\"inputText\":\"TRAE其它几个有LDB的目录也都看一下。找一个最新的显示详细内容\",\"parsedQuery\":[\"TRAE其它几个有LDB的目录也都看一下。找一个最新的显示详细内容\"],\"multiMedia\":[]},{\"inputText\":\"不要只输出SESSIONID，还要显示包含这个的所有内容\",\"parsedQuery\":[\"不要只输出SESSIONID，还要显示包含这个的所有内容\"],\"multiMedia\":[]},{\"inputText\":\".344604964828025:cfe2c5114da31c699ba67256c5f3283d_69e942b269e3880c0907ff64.69e94d7569e3880c090800d0.69e94d7464105f2db01948db:Trae CN.T(2026/4/23 06:36:38)\\n.344604964828025:21a4cb8e1211edbc4fe4a9b3f1de6d9c_69e942b269e3880c0907ff64.69e94f5d69e3880c090800ee.69e94f5c64105f2db01948dc:Trae CN.T(2026/4/23 06:44:45)\\n\\n这2条你根据时间来推测一下。那一条跟你上次显示的那个ID有哪些关联性\",\"parsedQuery\":[\".344604964828025:cfe2c5114da31c699ba67256c5f3283d_69e942b269e3880c0907ff64.69e94d7569e3880c090800d0.69e94d7464105f2db01948db:Trae CN.T(2026/4/23 06:36:38)\",\"\\n\",\".344604964828025:21a4cb8e1211edbc4fe4a9b3f1de6d9c_69e942b269e3880c0907ff64.69e94f5d69e3880c090800ee.69e94f5c64105f2db01948dc:Trae CN.T(2026/4/23 06:44:45)\",\"\\n\",\"\\n\",\"这2条你根据时间来推测一下。那一条跟你上次显示的那个ID有哪些关联性\"],\"multiMedia\":[]},{\"inputText\":\"查询网络  TRAE 导出的会话是从哪个文件导出的\",\"parsedQuery\":[\"查询网络  TRAE 导出的会话是从哪个文件导出的\"],\"multiMedia\":[]},{\"inputText\":\"你用代码来看一下state.vscdb\\n上面提到的那个插件是否可以安装 有源码就下载下源码\",\"parsedQuery\":[\"你用代码来看一下state.vscdb\",\"\\n\",\"上面提到的那个插件是否可以安装 有源码就下载下源码 \"],\"multiMedia\":[]},{\"inputText\":\"b096a0cb70b9f3ed2c84e12de697ff26 这个文件夹就是我们现在对应的文件夹，里面的信息分析研究下。从网络搜索下最新资料\",\"parsedQuery\":[\"b096a0cb70b9f3ed2c84e12de697ff26 这个文件夹就是我们现在对应的文件夹，里面的信息分析研究下。从网络搜索下最新资料\"],\"multiMedia\":[]}]",
+      "decoded_value": [
+        {
+          "inputText": "现在是solo模式，每一次对话结束，要把TRAE的SOLO SESSION ID也要输出",
+          "parsedQuery": [
+            "现在是solo模式，每一次对话结束，要把TRAE的SOLO SESSION ID也要输出 "
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "能不能从TRAE的C:\\Users\\ai88\\AppData\\Local\\Programs\\Trae CN目录中找到对应的SESSIONID   .344604964828025:4f610184104c996af887588be5eab820_69e942b269e3880c0907ff64.69e9449b69e3880c0907ff68.69e9449964105f2db01948cd:Trae CN.T(2026/4/23 05:58:51)",
+          "parsedQuery": [
+            "能不能从TRAE的C:\\Users\\ai88\\AppData\\Local\\Programs\\Trae CN目录中找到对应的SESSIONID   .344604964828025:4f610184104c996af887588be5eab820_69e942b269e3880c0907ff64.69e9449b69e3880c0907ff68.69e9449964105f2db01948cd:Trae CN.T(2026/4/23 05:58:51)"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "这次的SESSION ID是多少",
+          "parsedQuery": [
+            "这次的SESSION ID是多少"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "LevelDB是什么，能不能直接打开看",
+          "parsedQuery": [
+            "LevelDB是什么，能不能直接打开看"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "有进行COMMIT操作了吗？规则 写了，你没有操作。要如何写",
+          "parsedQuery": [
+            "有进行COMMIT操作了吗？规则 写了，你没有操作。要如何写"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\   写个程序 来看下",
+          "parsedQuery": [
+            "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\   写个程序 来看下"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "git这个规则 ，修改：\n如果仓库不存在，则自动进行init操作\n把检查是事有文件变更需求去掉",
+          "parsedQuery": [
+            "git这个规则 ，修改：",
+            "\n",
+            "如果仓库不存在，则自动进行init操作",
+            "\n",
+            "把检查是事有文件变更需求去掉"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "输出一个最新的在LDB中的数据",
+          "parsedQuery": [
+            "输出一个最新的在LDB中的数据"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "那你看一下。找最新的时间。就是机器当前的时间前一点",
+          "parsedQuery": [
+            "那你看一下。找最新的时间。就是机器当前的时间前一点"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "现在是6:24,应该显示这附近的呀",
+          "parsedQuery": [
+            "现在是6:24,应该显示这附近的呀"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "最新的那条里详细的信息说一下",
+          "parsedQuery": [
+            "最新的那条里详细的信息说一下"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "为什么GIT的规则同有触发",
+          "parsedQuery": [
+            "为什么GIT的规则同有触发"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "github的规则要修改\n确保git status\n结果: fatal: not a git repository时，要进行 git init操作",
+          "parsedQuery": [
+            "github的规则要修改",
+            "\n",
+            "确保git status",
+            "\n",
+            "结果: fatal: not a git repository时，要进行 git init操作"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "TRAE其它几个有LDB的目录也都看一下。找一个最新的显示详细内容",
+          "parsedQuery": [
+            "TRAE其它几个有LDB的目录也都看一下。找一个最新的显示详细内容"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "不要只输出SESSIONID，还要显示包含这个的所有内容",
+          "parsedQuery": [
+            "不要只输出SESSIONID，还要显示包含这个的所有内容"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": ".344604964828025:cfe2c5114da31c699ba67256c5f3283d_69e942b269e3880c0907ff64.69e94d7569e3880c090800d0.69e94d7464105f2db01948db:Trae CN.T(2026/4/23 06:36:38)\n.344604964828025:21a4cb8e1211edbc4fe4a9b3f1de6d9c_69e942b269e3880c0907ff64.69e94f5d69e3880c090800ee.69e94f5c64105f2db01948dc:Trae CN.T(2026/4/23 06:44:45)\n\n这2条你根据时间来推测一下。那一条跟你上次显示的那个ID有哪些关联性",
+          "parsedQuery": [
+            ".344604964828025:cfe2c5114da31c699ba67256c5f3283d_69e942b269e3880c0907ff64.69e94d7569e3880c090800d0.69e94d7464105f2db01948db:Trae CN.T(2026/4/23 06:36:38)",
+            "\n",
+            ".344604964828025:21a4cb8e1211edbc4fe4a9b3f1de6d9c_69e942b269e3880c0907ff64.69e94f5d69e3880c090800ee.69e94f5c64105f2db01948dc:Trae CN.T(2026/4/23 06:44:45)",
+            "\n",
+            "\n",
+            "这2条你根据时间来推测一下。那一条跟你上次显示的那个ID有哪些关联性"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "查询网络  TRAE 导出的会话是从哪个文件导出的",
+          "parsedQuery": [
+            "查询网络  TRAE 导出的会话是从哪个文件导出的"
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "你用代码来看一下state.vscdb\n上面提到的那个插件是否可以安装 有源码就下载下源码",
+          "parsedQuery": [
+            "你用代码来看一下state.vscdb",
+            "\n",
+            "上面提到的那个插件是否可以安装 有源码就下载下源码 "
+          ],
+          "multiMedia": []
+        },
+        {
+          "inputText": "b096a0cb70b9f3ed2c84e12de697ff26 这个文件夹就是我们现在对应的文件夹，里面的信息分析研究下。从网络搜索下最新资料",
+          "parsedQuery": [
+            "b096a0cb70b9f3ed2c84e12de697ff26 这个文件夹就是我们现在对应的文件夹，里面的信息分析研究下。从网络搜索下最新资料"
+          ],
+          "multiMedia": []
+        }
+      ]
+    },
+    {
+      "key": "icube-ai-agent-storage-input-history-query",
+      "raw_value_base64": "{\"inputText\":\"\",\"parsedQuery\":[],\"images\":[],\"multiMedia\":[]}",
+      "decoded_value": {
+        "inputText": "",
+        "parsedQuery": [],
+        "images": [],
+        "multiMedia": []
+      }
+    },
+    {
+      "key": "icube-modules-preview",
+      "raw_value_base64": "{\"icube-modules-preview\":{\"collapsed\":false,\"isHidden\":true}}",
+      "decoded_value": {
+        "icube-modules-preview": {
+          "collapsed": false,
+          "isHidden": true
+        }
+      }
+    },
+    {
+      "key": "icube_session_agent_map",
+      "raw_value_base64": "{\"69e942b269e3880c0907ff64\":\"solo_coder\"}",
+      "decoded_value": {
+        "69e942b269e3880c0907ff64": "solo_coder"
+      }
+    },
+    {
+      "key": "memento/icube-ai-agent-storage",
+      "raw_value_base64": "{\"list\":[{\"isCurrent\":true,\"sessionId\":\"69e942b269e3880c0907ff64\",\"messages\":[]}],\"currentSessionId\":\"69e942b269e3880c0907ff64\"}",
+      "decoded_value": {
+        "list": [
+          {
+            "isCurrent": true,
+            "sessionId": "69e942b269e3880c0907ff64",
+            "messages": []
+          }
+        ],
+        "currentSessionId": "69e942b269e3880c0907ff64"
+      }
+    },
+    {
+      "key": "memento/workbench.editorParts",
+      "raw_value_base64": "{\"editorparts.state\":{\"soloParts\":[{\"state\":{\"groupsLabel\":\"solo_doc\",\"serializedGrid\":{\"root\":{\"type\":\"branch\",\"data\":[{\"type\":\"leaf\",\"data\":{\"id\":1,\"editors\":[],\"mru\":[]},\"size\":100}],\"size\":836},\"orientation\":0,\"width\":836,\"height\":-4},\"activeGroup\":1,\"mostRecentActiveGroups\":[1]}},{\"state\":{\"groupsLabel\":\"solo_terminal\",\"serializedGrid\":{\"root\":{\"type\":\"branch\",\"data\":[{\"type\":\"leaf\",\"data\":{\"id\":2,\"editors\":[],\"mru\":[]},\"size\":100}],\"size\":836},\"orientation\":0,\"width\":836,\"height\":-4},\"activeGroup\":2,\"mostRecentActiveGroups\":[2]}},{\"state\":{\"groupsLabel\":\"solo_browser\",\"serializedGrid\":{\"root\":{\"type\":\"branch\",\"data\":[{\"type\":\"leaf\",\"data\":{\"id\":3,\"editors\":[],\"mru\":[]},\"size\":100}],\"size\":836},\"orientation\":0,\"width\":836,\"height\":-4},\"activeGroup\":3,\"mostRecentActiveGroups\":[3]}},{\"state\":{\"groupsLabel\":\"solo_diff_view\",\"serializedGrid\":{\"root\":{\"type\":\"branch\",\"data\":[{\"type\":\"leaf\",\"data\":{\"id\":4,\"editors\":[],\"mru\":[]},\"size\":100}],\"size\":836},\"orientation\":0,\"width\":836,\"height\":-4},\"activeGroup\":4,\"mostRecentActiveGroups\":[4]}},{\"state\":{\"groupsLabel\":\"solo_figma\",\"serializedGrid\":{\"root\":{\"type\":\"branch\",\"data\":[{\"type\":\"leaf\",\"data\":{\"id\":5,\"editors\":[],\"mru\":[]},\"size\":100}],\"size\":836},\"orientation\":0,\"width\":836,\"height\":-4},\"activeGroup\":5,\"mostRecentActiveGroups\":[5]}},{\"state\":{\"groupsLabel\":\"solo_supabase\",\"serializedGrid\":{\"root\":{\"type\":\"branch\",\"data\":[{\"type\":\"leaf\",\"data\":{\"id\":6,\"editors\":[],\"mru\":[]},\"size\":100}],\"size\":836},\"orientation\":0,\"width\":836,\"height\":-4},\"activeGroup\":6,\"mostRecentActiveGroups\":[6]}},{\"state\":{\"groupsLabel\":\"solo_integration\",\"serializedGrid\":{\"root\":{\"type\":\"branch\",\"data\":[{\"type\":\"leaf\",\"data\":{\"id\":7,\"editors\":[],\"mru\":[]},\"size\":100}],\"size\":836},\"orientation\":0,\"width\":836,\"height\":-4},\"activeGroup\":7,\"mostRecentActiveGroups\":[7]}},{\"state\":{\"groupsLabel\":\"solo_custom_agent\",\"serializedGrid\":{\"root\":{\"type\":\"branch\",\"data\":[{\"type\":\"leaf\",\"data\":{\"id\":8,\"editors\":[],\"mru\":[]},\"size\":100}],\"size\":836},\"orientation\":0,\"width\":836,\"height\":-4},\"activeGroup\":8,\"mostRecentActiveGroups\":[8]}},{\"state\":{\"groupsLabel\":\"solo_agent_extension\",\"serializedGrid\":{\"root\":{\"type\":\"branch\",\"data\":[{\"type\":\"leaf\",\"data\":{\"id\":9,\"editors\":[],\"mru\":[]},\"size\":100}],\"size\":836},\"orientation\":0,\"width\":836,\"height\":-4},\"activeGroup\":9,\"mostRecentActiveGroups\":[9]}},{\"state\":{\"groupsLabel\":\"solo_deepwiki\",\"serializedGrid\":{\"root\":{\"type\":\"branch\",\"data\":[{\"type\":\"leaf\",\"data\":{\"id\":10,\"editors\":[],\"mru\":[]},\"size\":100}],\"size\":836},\"orientation\":0,\"width\":836,\"height\":-4},\"activeGroup\":10,\"mostRecentActiveGroups\":[10]}},{\"state\":{\"groupsLabel\":\"solo_settings\",\"serializedGrid\":{\"root\":{\"type\":\"branch\",\"data\":[{\"type\":\"leaf\",\"data\":{\"id\":11,\"editors\":[{\"id\":\"workbench.input.icubeSoloComponentEditor\",\"value\":\"{\\\"resource\\\":\\\"icube-solo-component://icube-settings/\\\"}\"}],\"mru\":[0],\"preview\":0},\"size\":100}],\"size\":836},\"orientation\":0,\"width\":836,\"height\":-4},\"activeGroup\":11,\"mostRecentActiveGroups\":[11]}},{\"state\":{\"groupsLabel\":\"solo_empty\",\"serializedGrid\":{\"root\":{\"type\":\"branch\",\"data\":[{\"type\":\"leaf\",\"data\":{\"id\":12,\"editors\":[],\"mru\":[]},\"size\":100}],\"size\":836},\"orientation\":0,\"width\":836,\"height\":-4},\"activeGroup\":12,\"mostRecentActiveGroups\":[12]}}],\"auxiliary\":[],\"mru\":[0,11]}}",
+      "decoded_value": {
+        "editorparts.state": {
+          "soloParts": [
+            {
+              "state": {
+                "groupsLabel": "solo_doc",
+                "serializedGrid": {
+                  "root": {
+                    "type": "branch",
+                    "data": [
+                      {
+                        "type": "leaf",
+                        "data": {
+                          "id": 1,
+                          "editors": [],
+                          "mru": []
+                        },
+                        "size": 100
+                      }
+                    ],
+                    "size": 836
+                  },
+                  "orientation": 0,
+                  "width": 836,
+                  "height": -4
+                },
+                "activeGroup": 1,
+                "mostRecentActiveGroups": [
+                  1
+                ]
+              }
+            },
+            {
+              "state": {
+                "groupsLabel": "solo_terminal",
+                "serializedGrid": {
+                  "root": {
+                    "type": "branch",
+                    "data": [
+                      {
+                        "type": "leaf",
+                        "data": {
+                          "id": 2,
+                          "editors": [],
+                          "mru": []
+                        },
+                        "size": 100
+                      }
+                    ],
+                    "size": 836
+                  },
+                  "orientation": 0,
+                  "width": 836,
+                  "height": -4
+                },
+                "activeGroup": 2,
+                "mostRecentActiveGroups": [
+                  2
+                ]
+              }
+            },
+            {
+              "state": {
+                "groupsLabel": "solo_browser",
+                "serializedGrid": {
+                  "root": {
+                    "type": "branch",
+                    "data": [
+                      {
+                        "type": "leaf",
+                        "data": {
+                          "id": 3,
+                          "editors": [],
+                          "mru": []
+                        },
+                        "size": 100
+                      }
+                    ],
+                    "size": 836
+                  },
+                  "orientation": 0,
+                  "width": 836,
+                  "height": -4
+                },
+                "activeGroup": 3,
+                "mostRecentActiveGroups": [
+                  3
+                ]
+              }
+            },
+            {
+              "state": {
+                "groupsLabel": "solo_diff_view",
+                "serializedGrid": {
+                  "root": {
+                    "type": "branch",
+                    "data": [
+                      {
+                        "type": "leaf",
+                        "data": {
+                          "id": 4,
+                          "editors": [],
+                          "mru": []
+                        },
+                        "size": 100
+                      }
+                    ],
+                    "size": 836
+                  },
+                  "orientation": 0,
+                  "width": 836,
+                  "height": -4
+                },
+                "activeGroup": 4,
+                "mostRecentActiveGroups": [
+                  4
+                ]
+              }
+            },
+            {
+              "state": {
+                "groupsLabel": "solo_figma",
+                "serializedGrid": {
+                  "root": {
+                    "type": "branch",
+                    "data": [
+                      {
+                        "type": "leaf",
+                        "data": {
+                          "id": 5,
+                          "editors": [],
+                          "mru": []
+                        },
+                        "size": 100
+                      }
+                    ],
+                    "size": 836
+                  },
+                  "orientation": 0,
+                  "width": 836,
+                  "height": -4
+                },
+                "activeGroup": 5,
+                "mostRecentActiveGroups": [
+                  5
+                ]
+              }
+            },
+            {
+              "state": {
+                "groupsLabel": "solo_supabase",
+                "serializedGrid": {
+                  "root": {
+                    "type": "branch",
+                    "data": [
+                      {
+                        "type": "leaf",
+                        "data": {
+                          "id": 6,
+                          "editors": [],
+                          "mru": []
+                        },
+                        "size": 100
+                      }
+                    ],
+                    "size": 836
+                  },
+                  "orientation": 0,
+                  "width": 836,
+                  "height": -4
+                },
+                "activeGroup": 6,
+                "mostRecentActiveGroups": [
+                  6
+                ]
+              }
+            },
+            {
+              "state": {
+                "groupsLabel": "solo_integration",
+                "serializedGrid": {
+                  "root": {
+                    "type": "branch",
+                    "data": [
+                      {
+                        "type": "leaf",
+                        "data": {
+                          "id": 7,
+                          "editors": [],
+                          "mru": []
+                        },
+                        "size": 100
+                      }
+                    ],
+                    "size": 836
+                  },
+                  "orientation": 0,
+                  "width": 836,
+                  "height": -4
+                },
+                "activeGroup": 7,
+                "mostRecentActiveGroups": [
+                  7
+                ]
+              }
+            },
+            {
+              "state": {
+                "groupsLabel": "solo_custom_agent",
+                "serializedGrid": {
+                  "root": {
+                    "type": "branch",
+                    "data": [
+                      {
+                        "type": "leaf",
+                        "data": {
+                          "id": 8,
+                          "editors": [],
+                          "mru": []
+                        },
+                        "size": 100
+                      }
+                    ],
+                    "size": 836
+                  },
+                  "orientation": 0,
+                  "width": 836,
+                  "height": -4
+                },
+                "activeGroup": 8,
+                "mostRecentActiveGroups": [
+                  8
+                ]
+              }
+            },
+            {
+              "state": {
+                "groupsLabel": "solo_agent_extension",
+                "serializedGrid": {
+                  "root": {
+                    "type": "branch",
+                    "data": [
+                      {
+                        "type": "leaf",
+                        "data": {
+                          "id": 9,
+                          "editors": [],
+                          "mru": []
+                        },
+                        "size": 100
+                      }
+                    ],
+                    "size": 836
+                  },
+                  "orientation": 0,
+                  "width": 836,
+                  "height": -4
+                },
+                "activeGroup": 9,
+                "mostRecentActiveGroups": [
+                  9
+                ]
+              }
+            },
+            {
+              "state": {
+                "groupsLabel": "solo_deepwiki",
+                "serializedGrid": {
+                  "root": {
+                    "type": "branch",
+                    "data": [
+                      {
+                        "type": "leaf",
+                        "data": {
+                          "id": 10,
+                          "editors": [],
+                          "mru": []
+                        },
+                        "size": 100
+                      }
+                    ],
+                    "size": 836
+                  },
+                  "orientation": 0,
+                  "width": 836,
+                  "height": -4
+                },
+                "activeGroup": 10,
+                "mostRecentActiveGroups": [
+                  10
+                ]
+              }
+            },
+            {
+              "state": {
+                "groupsLabel": "solo_settings",
+                "serializedGrid": {
+                  "root": {
+                    "type": "branch",
+                    "data": [
+                      {
+                        "type": "leaf",
+                        "data": {
+                          "id": 11,
+                          "editors": [
+                            {
+                              "id": "workbench.input.icubeSoloComponentEditor",
+                              "value": "{\"resource\":\"icube-solo-component://icube-settings/\"}"
+                            }
+                          ],
+                          "mru": [
+                            0
+                          ],
+                          "preview": 0
+                        },
+                        "size": 100
+                      }
+                    ],
+                    "size": 836
+                  },
+                  "orientation": 0,
+                  "width": 836,
+                  "height": -4
+                },
+                "activeGroup": 11,
+                "mostRecentActiveGroups": [
+                  11
+                ]
+              }
+            },
+            {
+              "state": {
+                "groupsLabel": "solo_empty",
+                "serializedGrid": {
+                  "root": {
+                    "type": "branch",
+                    "data": [
+                      {
+                        "type": "leaf",
+                        "data": {
+                          "id": 12,
+                          "editors": [],
+                          "mru": []
+                        },
+                        "size": 100
+                      }
+                    ],
+                    "size": 836
+                  },
+                  "orientation": 0,
+                  "width": 836,
+                  "height": -4
+                },
+                "activeGroup": 12,
+                "mostRecentActiveGroups": [
+                  12
+                ]
+              }
+            }
+          ],
+          "auxiliary": [],
+          "mru": [
+            0,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "key": "memento/workbench.editors.files.textFileEditor",
+      "raw_value_base64": "{\"textEditorViewState\":[[\"file:///c%3A/Users/ai88/AppData/Roaming/Trae%20CN/Local%20State\",{\"0\":{\"cursorState\":[{\"inSelectionMode\":false,\"selectionStart\":{\"lineNumber\":1,\"column\":435},\"position\":{\"lineNumber\":1,\"column\":435}}],\"viewState\":{\"scrollLeft\":2940,\"firstPosition\":{\"lineNumber\":1,\"column\":1},\"firstPositionDeltaTop\":8},\"contributionsState\":{\"editor.contrib.folding\":{\"lineCount\":1,\"provider\":\"indent\",\"foldedImports\":false},\"editor.contrib.wordHighlighter\":false}}}],[\"file:///c%3A/project/yimia/coding/project/.trae/rules/github-pr.md\",{\"0\":{\"cursorState\":[{\"inSelectionMode\":false,\"selectionStart\":{\"lineNumber\":1,\"column\":1},\"position\":{\"lineNumber\":1,\"column\":1}}],\"viewState\":{\"scrollLeft\":0,\"firstPosition\":{\"lineNumber\":1,\"column\":1},\"firstPositionDeltaTop\":8},\"contributionsState\":{\"editor.contrib.folding\":{\"lineCount\":6,\"provider\":\"syntax\",\"foldedImports\":false},\"editor.contrib.wordHighlighter\":false}}}],[\"file:///c%3A/project/yimia/coding/project/.trae/rules/solo-session-id.md\",{\"0\":{\"cursorState\":[{\"inSelectionMode\":false,\"selectionStart\":{\"lineNumber\":1,\"column\":1},\"position\":{\"lineNumber\":1,\"column\":1}}],\"viewState\":{\"scrollLeft\":0,\"firstPosition\":{\"lineNumber\":6,\"column\":1},\"firstPositionDeltaTop\":-10},\"contributionsState\":{\"editor.contrib.folding\":{\"lineCount\":25,\"provider\":\"syntax\",\"foldedImports\":false},\"editor.contrib.wordHighlighter\":false}}}],[\"file:///c%3A/project/yimia/coding/project/latest_session_ids.json\",{\"0\":{\"cursorState\":[{\"inSelectionMode\":true,\"selectionStart\":{\"lineNumber\":1,\"column\":1},\"position\":{\"lineNumber\":5180,\"column\":2}}],\"viewState\":{\"scrollLeft\":0,\"firstPosition\":{\"lineNumber\":34,\"column\":1},\"firstPositionDeltaTop\":-16},\"contributionsState\":{\"editor.contrib.folding\":{\"lineCount\":5180,\"provider\":\"syntax\",\"foldedImports\":false},\"editor.contrib.wordHighlighter\":false}}}]]}",
+      "decoded_value": {
+        "textEditorViewState": [
+          [
+            "file:///c%3A/Users/ai88/AppData/Roaming/Trae%20CN/Local%20State",
+            {
+              "0": {
+                "cursorState": [
+                  {
+                    "inSelectionMode": false,
+                    "selectionStart": {
+                      "lineNumber": 1,
+                      "column": 435
+                    },
+                    "position": {
+                      "lineNumber": 1,
+                      "column": 435
+                    }
+                  }
+                ],
+                "viewState": {
+                  "scrollLeft": 2940,
+                  "firstPosition": {
+                    "lineNumber": 1,
+                    "column": 1
+                  },
+                  "firstPositionDeltaTop": 8
+                },
+                "contributionsState": {
+                  "editor.contrib.folding": {
+                    "lineCount": 1,
+                    "provider": "indent",
+                    "foldedImports": false
+                  },
+                  "editor.contrib.wordHighlighter": false
+                }
+              }
+            }
+          ],
+          [
+            "file:///c%3A/project/yimia/coding/project/.trae/rules/github-pr.md",
+            {
+              "0": {
+                "cursorState": [
+                  {
+                    "inSelectionMode": false,
+                    "selectionStart": {
+                      "lineNumber": 1,
+                      "column": 1
+                    },
+                    "position": {
+                      "lineNumber": 1,
+                      "column": 1
+                    }
+                  }
+                ],
+                "viewState": {
+                  "scrollLeft": 0,
+                  "firstPosition": {
+                    "lineNumber": 1,
+                    "column": 1
+                  },
+                  "firstPositionDeltaTop": 8
+                },
+                "contributionsState": {
+                  "editor.contrib.folding": {
+                    "lineCount": 6,
+                    "provider": "syntax",
+                    "foldedImports": false
+                  },
+                  "editor.contrib.wordHighlighter": false
+                }
+              }
+            }
+          ],
+          [
+            "file:///c%3A/project/yimia/coding/project/.trae/rules/solo-session-id.md",
+            {
+              "0": {
+                "cursorState": [
+                  {
+                    "inSelectionMode": false,
+                    "selectionStart": {
+                      "lineNumber": 1,
+                      "column": 1
+                    },
+                    "position": {
+                      "lineNumber": 1,
+                      "column": 1
+                    }
+                  }
+                ],
+                "viewState": {
+                  "scrollLeft": 0,
+                  "firstPosition": {
+                    "lineNumber": 6,
+                    "column": 1
+                  },
+                  "firstPositionDeltaTop": -10
+                },
+                "contributionsState": {
+                  "editor.contrib.folding": {
+                    "lineCount": 25,
+                    "provider": "syntax",
+                    "foldedImports": false
+                  },
+                  "editor.contrib.wordHighlighter": false
+                }
+              }
+            }
+          ],
+          [
+            "file:///c%3A/project/yimia/coding/project/latest_session_ids.json",
+            {
+              "0": {
+                "cursorState": [
+                  {
+                    "inSelectionMode": true,
+                    "selectionStart": {
+                      "lineNumber": 1,
+                      "column": 1
+                    },
+                    "position": {
+                      "lineNumber": 5180,
+                      "column": 2
+                    }
+                  }
+                ],
+                "viewState": {
+                  "scrollLeft": 0,
+                  "firstPosition": {
+                    "lineNumber": 34,
+                    "column": 1
+                  },
+                  "firstPositionDeltaTop": -16
+                },
+                "contributionsState": {
+                  "editor.contrib.folding": {
+                    "lineCount": 5180,
+                    "provider": "syntax",
+                    "foldedImports": false
+                  },
+                  "editor.contrib.wordHighlighter": false
+                }
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "key": "memento/workbench.parts.editor",
+      "raw_value_base64": "{\"editorpart.state\":{\"groupsLabel\":\"\",\"serializedGrid\":{\"root\":{\"type\":\"branch\",\"data\":[{\"type\":\"leaf\",\"data\":{\"id\":0,\"editors\":[{\"id\":\"workbench.editors.files.fileEditorInput\",\"value\":\"{\\\"resourceJSON\\\":{\\\"$mid\\\":1,\\\"fsPath\\\":\\\"c:\\\\\\\\project\\\\\\\\yimia\\\\\\\\coding\\\\\\\\project\\\\\\\\.trae\\\\\\\\rules\\\\\\\\github-pr.md\\\",\\\"_sep\\\":1,\\\"external\\\":\\\"file:///c%3A/project/yimia/coding/project/.trae/rules/github-pr.md\\\",\\\"path\\\":\\\"/c:/project/yimia/coding/project/.trae/rules/github-pr.md\\\",\\\"scheme\\\":\\\"file\\\"},\\\"encoding\\\":\\\"utf8\\\"}\"},{\"id\":\"workbench.editors.files.fileEditorInput\",\"value\":\"{\\\"resourceJSON\\\":{\\\"$mid\\\":1,\\\"fsPath\\\":\\\"c:\\\\\\\\project\\\\\\\\yimia\\\\\\\\coding\\\\\\\\project\\\\\\\\latest_session_ids.json\\\",\\\"_sep\\\":1,\\\"external\\\":\\\"file:///c%3A/project/yimia/coding/project/latest_session_ids.json\\\",\\\"path\\\":\\\"/c:/project/yimia/coding/project/latest_session_ids.json\\\",\\\"scheme\\\":\\\"file\\\"},\\\"encoding\\\":\\\"utf8\\\"}\"},{\"id\":\"workbench.editors.files.fileEditorInput\",\"value\":\"{\\\"resourceJSON\\\":{\\\"$mid\\\":1,\\\"fsPath\\\":\\\"c:\\\\\\\\Users\\\\\\\\ai88\\\\\\\\AppData\\\\\\\\Roaming\\\\\\\\Trae CN\\\\\\\\Local State\\\",\\\"_sep\\\":1,\\\"external\\\":\\\"file:///c%3A/Users/ai88/AppData/Roaming/Trae%20CN/Local%20State\\\",\\\"path\\\":\\\"/C:/Users/ai88/AppData/Roaming/Trae CN/Local State\\\",\\\"scheme\\\":\\\"file\\\"},\\\"encoding\\\":\\\"utf8\\\"}\"}],\"mru\":[1,0,2]},\"size\":836}],\"size\":536},\"orientation\":0,\"width\":536,\"height\":836},\"activeGroup\":0,\"mostRecentActiveGroups\":[0]}}",
+      "decoded_value": {
+        "editorpart.state": {
+          "groupsLabel": "",
+          "serializedGrid": {
+            "root": {
+              "type": "branch",
+              "data": [
+                {
+                  "type": "leaf",
+                  "data": {
+                    "id": 0,
+                    "editors": [
+                      {
+                        "id": "workbench.editors.files.fileEditorInput",
+                        "value": "{\"resourceJSON\":{\"$mid\":1,\"fsPath\":\"c:\\\\project\\\\yimia\\\\coding\\\\project\\\\.trae\\\\rules\\\\github-pr.md\",\"_sep\":1,\"external\":\"file:///c%3A/project/yimia/coding/project/.trae/rules/github-pr.md\",\"path\":\"/c:/project/yimia/coding/project/.trae/rules/github-pr.md\",\"scheme\":\"file\"},\"encoding\":\"utf8\"}"
+                      },
+                      {
+                        "id": "workbench.editors.files.fileEditorInput",
+                        "value": "{\"resourceJSON\":{\"$mid\":1,\"fsPath\":\"c:\\\\project\\\\yimia\\\\coding\\\\project\\\\latest_session_ids.json\",\"_sep\":1,\"external\":\"file:///c%3A/project/yimia/coding/project/latest_session_ids.json\",\"path\":\"/c:/project/yimia/coding/project/latest_session_ids.json\",\"scheme\":\"file\"},\"encoding\":\"utf8\"}"
+                      },
+                      {
+                        "id": "workbench.editors.files.fileEditorInput",
+                        "value": "{\"resourceJSON\":{\"$mid\":1,\"fsPath\":\"c:\\\\Users\\\\ai88\\\\AppData\\\\Roaming\\\\Trae CN\\\\Local State\",\"_sep\":1,\"external\":\"file:///c%3A/Users/ai88/AppData/Roaming/Trae%20CN/Local%20State\",\"path\":\"/C:/Users/ai88/AppData/Roaming/Trae CN/Local State\",\"scheme\":\"file\"},\"encoding\":\"utf8\"}"
+                      }
+                    ],
+                    "mru": [
+                      1,
+                      0,
+                      2
+                    ]
+                  },
+                  "size": 836
+                }
+              ],
+              "size": 536
+            },
+            "orientation": 0,
+            "width": 536,
+            "height": 836
+          },
+          "activeGroup": 0,
+          "mostRecentActiveGroups": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "key": "memento/workbench.view.extensions",
+      "raw_value_base64": "{\"query.value\":\"\"}",
+      "decoded_value": {
+        "query.value": ""
+      }
+    },
+    {
+      "key": "ms-python.debugpy",
+      "raw_value_base64": "{\"PYTHON_WORKSPACE_STORAGE_KEYS\":[{\"key\":\"PYTHON_EXTENSION_WORKSPACE_STORAGE_KEYS\",\"defaultValue\":[]}]}",
+      "decoded_value": {
+        "PYTHON_WORKSPACE_STORAGE_KEYS": [
+          {
+            "key": "PYTHON_EXTENSION_WORKSPACE_STORAGE_KEYS",
+            "defaultValue": []
+          }
+        ]
+      }
+    },
+    {
+      "key": "ms-python.python",
+      "raw_value_base64": "{\"PYTHON_WORKSPACE_STORAGE_KEYS\":[{\"key\":\"showNativeTensorBoardPrompt\",\"defaultValue\":true},{\"key\":\"autoSelectionInterpretersQueried-c:\\\\project\\\\yimia\\\\coding\\\\project\"},{\"key\":\"PYTHON_EXTENSION_WORKSPACE_STORAGE_KEYS\",\"defaultValue\":[]},{\"key\":\"autoSelectedWorkspacePythonInterpreter-c:\\\\project\\\\yimia\\\\coding\\\\project\"}],\"autoSelectedWorkspacePythonInterpreter-c:\\\\project\\\\yimia\\\\coding\\\\project\":{\"id\":\"C:\\\\USERS\\\\AI88\\\\.WORKBUDDY\\\\BINARIES\\\\PYTHON\\\\VERSIONS\\\\3.14.3\\\\PYTHON.EXE\",\"sysPrefix\":\"C:\\\\Users\\\\ai88\\\\.workbuddy\\\\binaries\\\\python\\\\versions\\\\3.14.3\",\"envType\":\"Global\",\"envName\":\"\",\"envPath\":\"\",\"path\":\"C:\\\\Users\\\\ai88\\\\.workbuddy\\\\binaries\\\\python\\\\versions\\\\3.14.3\\\\python.exe\",\"architecture\":3,\"sysVersion\":\"3.14.3 (main, Feb  3 2026, 22:53:56) [MSC v.1944 64 bit (AMD64)]\",\"version\":{\"raw\":\"3.14.3\",\"major\":3,\"minor\":14,\"patch\":3,\"build\":[],\"prerelease\":[\"final\",\"0\"]},\"displayName\":\"Python 3.14.3 64-bit\",\"detailedDisplayName\":\"Python 3.14.3 64-bit\"},\"autoSelectionInterpretersQueried-c:\\\\project\\\\yimia\\\\coding\\\\project\":true}",
+      "decoded_value": {
+        "PYTHON_WORKSPACE_STORAGE_KEYS": [
+          {
+            "key": "showNativeTensorBoardPrompt",
+            "defaultValue": true
+          },
+          {
+            "key": "autoSelectionInterpretersQueried-c:\\project\\yimia\\coding\\project"
+          },
+          {
+            "key": "PYTHON_EXTENSION_WORKSPACE_STORAGE_KEYS",
+            "defaultValue": []
+          },
+          {
+            "key": "autoSelectedWorkspacePythonInterpreter-c:\\project\\yimia\\coding\\project"
+          }
+        ],
+        "autoSelectedWorkspacePythonInterpreter-c:\\project\\yimia\\coding\\project": {
+          "id": "C:\\USERS\\AI88\\.WORKBUDDY\\BINARIES\\PYTHON\\VERSIONS\\3.14.3\\PYTHON.EXE",
+          "sysPrefix": "C:\\Users\\ai88\\.workbuddy\\binaries\\python\\versions\\3.14.3",
+          "envType": "Global",
+          "envName": "",
+          "envPath": "",
+          "path": "C:\\Users\\ai88\\.workbuddy\\binaries\\python\\versions\\3.14.3\\python.exe",
+          "architecture": 3,
+          "sysVersion": "3.14.3 (main, Feb  3 2026, 22:53:56) [MSC v.1944 64 bit (AMD64)]",
+          "version": {
+            "raw": "3.14.3",
+            "major": 3,
+            "minor": 14,
+            "patch": 3,
+            "build": [],
+            "prerelease": [
+              "final",
+              "0"
+            ]
+          },
+          "displayName": "Python 3.14.3 64-bit",
+          "detailedDisplayName": "Python 3.14.3 64-bit"
+        },
+        "autoSelectionInterpretersQueried-c:\\project\\yimia\\coding\\project": true
+      }
+    },
+    {
+      "key": "ms-python.vscode-python-envs",
+      "raw_value_base64": "{}",
+      "decoded_value": "{}"
+    },
+    {
+      "key": "need_enable_limit_index_ckg",
+      "raw_value_base64": "true",
+      "decoded_value": "true"
+    },
+    {
+      "key": "need_refresh_ckg",
+      "raw_value_base64": "true",
+      "decoded_value": "true"
+    },
+    {
+      "key": "output.activechannel",
+      "raw_value_base64": "tasks",
+      "decoded_value": "tasks"
+    },
+    {
+      "key": "scm:view:visibleRepositories",
+      "raw_value_base64": "{\"all\":[\"git:Git:file:///c%3A/project/yimia/coding/project\"],\"visible\":[0],\"sortKey\":\"discoveryTime\"}",
+      "decoded_value": {
+        "all": [
+          "git:Git:file:///c%3A/project/yimia/coding/project"
+        ],
+        "visible": [
+          0
+        ],
+        "sortKey": "discoveryTime"
+      }
+    },
+    {
+      "key": "soloTabBarData:v2",
+      "raw_value_base64": "{\"activeTabKey\":\"solo_ide_app\",\"availableTabList\":[\"solo_ide_app\",\"solo_doc\",\"solo_terminal\",\"solo_browser\",\"solo_diff_view\",\"solo_figma\",\"solo_custom_agent\",\"solo_agent_extension\",\"solo_deepwiki\",\"solo_settings\"],\"openedTabs\":[\"solo_ide_app\",\"solo_settings\"]}",
+      "decoded_value": {
+        "activeTabKey": "solo_ide_app",
+        "availableTabList": [
+          "solo_ide_app",
+          "solo_doc",
+          "solo_terminal",
+          "solo_browser",
+          "solo_diff_view",
+          "solo_figma",
+          "solo_custom_agent",
+          "solo_agent_extension",
+          "solo_deepwiki",
+          "solo_settings"
+        ],
+        "openedTabs": [
+          "solo_ide_app",
+          "solo_settings"
+        ]
+      }
+    },
+    {
+      "key": "terminal",
+      "raw_value_base64": "{\"terminal\":{\"collapsed\":false,\"isHidden\":true,\"size\":530}}",
+      "decoded_value": {
+        "terminal": {
+          "collapsed": false,
+          "isHidden": true,
+          "size": 530
+        }
+      }
+    },
+    {
+      "key": "terminal.integrated.environmentVariableCollectionsV2",
+      "raw_value_base64": "[{\"extensionIdentifier\":\"vscode.git\",\"collection\":[[\"GIT_ASKPASS\",{\"variable\":\"GIT_ASKPASS\",\"value\":\"c:\\\\Users\\\\ai88\\\\AppData\\\\Local\\\\Programs\\\\Trae CN\\\\resources\\\\app\\\\extensions\\\\git\\\\dist\\\\askpass.sh\",\"type\":1,\"options\":{\"applyAtProcessCreation\":true,\"applyAtShellIntegration\":false,\"applyToExtensionHost\":false}}],[\"VSCODE_GIT_ASKPASS_NODE\",{\"variable\":\"VSCODE_GIT_ASKPASS_NODE\",\"value\":\"C:\\\\Users\\\\ai88\\\\AppData\\\\Local\\\\Programs\\\\Trae CN\\\\Trae CN.exe\",\"type\":1,\"options\":{\"applyAtProcessCreation\":true,\"applyAtShellIntegration\":false,\"applyToExtensionHost\":false}}],[\"VSCODE_GIT_ASKPASS_EXTRA_ARGS\",{\"variable\":\"VSCODE_GIT_ASKPASS_EXTRA_ARGS\",\"value\":\"\",\"type\":1,\"options\":{\"applyAtProcessCreation\":true,\"applyAtShellIntegration\":false,\"applyToExtensionHost\":false}}],[\"VSCODE_GIT_ASKPASS_MAIN\",{\"variable\":\"VSCODE_GIT_ASKPASS_MAIN\",\"value\":\"c:\\\\Users\\\\ai88\\\\AppData\\\\Local\\\\Programs\\\\Trae CN\\\\resources\\\\app\\\\extensions\\\\git\\\\dist\\\\askpass-main.js\",\"type\":1,\"options\":{\"applyAtProcessCreation\":true,\"applyAtShellIntegration\":false,\"applyToExtensionHost\":false}}],[\"VSCODE_GIT_IPC_HANDLE\",{\"variable\":\"VSCODE_GIT_IPC_HANDLE\",\"value\":\"\\\\\\\\.\\\\pipe\\\\vscode-git-ff7d2f2bbc-sock\",\"type\":1,\"options\":{\"applyAtProcessCreation\":true,\"applyAtShellIntegration\":false,\"applyToExtensionHost\":false}}]],\"description\":[[\"\",{\"description\":\"启用以下功能: git auth provider\"}]]},{\"extensionIdentifier\":\"ms-python.debugpy\",\"collection\":[[\"PYDEVD_DISABLE_FILE_VALIDATION\",{\"variable\":\"PYDEVD_DISABLE_FILE_VALIDATION\",\"value\":\"1\",\"type\":1,\"options\":{\"applyAtProcessCreation\":true,\"applyAtShellIntegration\":false,\"applyToExtensionHost\":false}}],[\"VSCODE_DEBUGPY_ADAPTER_ENDPOINTS\",{\"variable\":\"VSCODE_DEBUGPY_ADAPTER_ENDPOINTS\",\"value\":\"c:\\\\Users\\\\ai88\\\\.trae-cn\\\\extensions\\\\ms-python.debugpy-2025.18.0-win32-x64\\\\.noConfigDebugAdapterEndpoints\\\\endpoint-7a2b8f910425ca2d.txt\",\"type\":1,\"options\":{\"applyAtProcessCreation\":true,\"applyAtShellIntegration\":false,\"applyToExtensionHost\":false}}],[\"PATH\",{\"variable\":\"PATH\",\"value\":\";c:\\\\Users\\\\ai88\\\\.trae-cn\\\\extensions\\\\ms-python.debugpy-2025.18.0-win32-x64\\\\bundled\\\\scripts\\\\noConfigScripts\",\"type\":2,\"options\":{\"applyAtProcessCreation\":true,\"applyAtShellIntegration\":false,\"applyToExtensionHost\":false}}],[\"BUNDLED_DEBUGPY_PATH\",{\"variable\":\"BUNDLED_DEBUGPY_PATH\",\"value\":\"c:\\\\Users\\\\ai88\\\\.trae-cn\\\\extensions\\\\ms-python.debugpy-2025.18.0-win32-x64\\\\bundled\\\\libs\\\\debugpy\",\"type\":1,\"options\":{\"applyAtProcessCreation\":true,\"applyAtShellIntegration\":false,\"applyToExtensionHost\":false}}]],\"description\":[[\"\",{\"description\":\"Enables use of [no-config debugging](https://github.com/microsoft/vscode-python-debugger/wiki/No%E2%80%90Config-Debugging), `debugpy <script.py>`, in the terminal.\"}]]},{\"extensionIdentifier\":\"ms-python.python\",\"collection\":[[\"PYTHONSTARTUP\",{\"variable\":\"PYTHONSTARTUP\",\"value\":\"c:\\\\Users\\\\ai88\\\\AppData\\\\Roaming\\\\Trae CN\\\\User\\\\workspaceStorage\\\\b096a0cb70b9f3ed2c84e12de697ff26\\\\ms-python.python\\\\pythonrc.py\",\"type\":1,\"options\":{\"applyAtProcessCreation\":true,\"applyAtShellIntegration\":false,\"applyToExtensionHost\":false}}],[\"PYTHON_BASIC_REPL\",{\"variable\":\"PYTHON_BASIC_REPL\",\"value\":\"1\",\"type\":1,\"options\":{\"applyAtProcessCreation\":true,\"applyAtShellIntegration\":false,\"applyToExtensionHost\":false}}]],\"description\":[[\"\",{\"description\":\"Enables `python.terminal.shellIntegration.enabled` by modifying `PYTHONSTARTUP` and `PYTHON_BASIC_REPL`\"}]]}]",
+      "decoded_value": [
+        {
+          "extensionIdentifier": "vscode.git",
+          "collection": [
+            [
+              "GIT_ASKPASS",
+              {
+                "variable": "GIT_ASKPASS",
+                "value": "c:\\Users\\ai88\\AppData\\Local\\Programs\\Trae CN\\resources\\app\\extensions\\git\\dist\\askpass.sh",
+                "type": 1,
+                "options": {
+                  "applyAtProcessCreation": true,
+                  "applyAtShellIntegration": false,
+                  "applyToExtensionHost": false
+                }
+              }
+            ],
+            [
+              "VSCODE_GIT_ASKPASS_NODE",
+              {
+                "variable": "VSCODE_GIT_ASKPASS_NODE",
+                "value": "C:\\Users\\ai88\\AppData\\Local\\Programs\\Trae CN\\Trae CN.exe",
+                "type": 1,
+                "options": {
+                  "applyAtProcessCreation": true,
+                  "applyAtShellIntegration": false,
+                  "applyToExtensionHost": false
+                }
+              }
+            ],
+            [
+              "VSCODE_GIT_ASKPASS_EXTRA_ARGS",
+              {
+                "variable": "VSCODE_GIT_ASKPASS_EXTRA_ARGS",
+                "value": "",
+                "type": 1,
+                "options": {
+                  "applyAtProcessCreation": true,
+                  "applyAtShellIntegration": false,
+                  "applyToExtensionHost": false
+                }
+              }
+            ],
+            [
+              "VSCODE_GIT_ASKPASS_MAIN",
+              {
+                "variable": "VSCODE_GIT_ASKPASS_MAIN",
+                "value": "c:\\Users\\ai88\\AppData\\Local\\Programs\\Trae CN\\resources\\app\\extensions\\git\\dist\\askpass-main.js",
+                "type": 1,
+                "options": {
+                  "applyAtProcessCreation": true,
+                  "applyAtShellIntegration": false,
+                  "applyToExtensionHost": false
+                }
+              }
+            ],
+            [
+              "VSCODE_GIT_IPC_HANDLE",
+              {
+                "variable": "VSCODE_GIT_IPC_HANDLE",
+                "value": "\\\\.\\pipe\\vscode-git-ff7d2f2bbc-sock",
+                "type": 1,
+                "options": {
+                  "applyAtProcessCreation": true,
+                  "applyAtShellIntegration": false,
+                  "applyToExtensionHost": false
+                }
+              }
+            ]
+          ],
+          "description": [
+            [
+              "",
+              {
+                "description": "启用以下功能: git auth provider"
+              }
+            ]
+          ]
+        },
+        {
+          "extensionIdentifier": "ms-python.debugpy",
+          "collection": [
+            [
+              "PYDEVD_DISABLE_FILE_VALIDATION",
+              {
+                "variable": "PYDEVD_DISABLE_FILE_VALIDATION",
+                "value": "1",
+                "type": 1,
+                "options": {
+                  "applyAtProcessCreation": true,
+                  "applyAtShellIntegration": false,
+                  "applyToExtensionHost": false
+                }
+              }
+            ],
+            [
+              "VSCODE_DEBUGPY_ADAPTER_ENDPOINTS",
+              {
+                "variable": "VSCODE_DEBUGPY_ADAPTER_ENDPOINTS",
+                "value": "c:\\Users\\ai88\\.trae-cn\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\.noConfigDebugAdapterEndpoints\\endpoint-7a2b8f910425ca2d.txt",
+                "type": 1,
+                "options": {
+                  "applyAtProcessCreation": true,
+                  "applyAtShellIntegration": false,
+                  "applyToExtensionHost": false
+                }
+              }
+            ],
+            [
+              "PATH",
+              {
+                "variable": "PATH",
+                "value": ";c:\\Users\\ai88\\.trae-cn\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts",
+                "type": 2,
+                "options": {
+                  "applyAtProcessCreation": true,
+                  "applyAtShellIntegration": false,
+                  "applyToExtensionHost": false
+                }
+              }
+            ],
+            [
+              "BUNDLED_DEBUGPY_PATH",
+              {
+                "variable": "BUNDLED_DEBUGPY_PATH",
+                "value": "c:\\Users\\ai88\\.trae-cn\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\libs\\debugpy",
+                "type": 1,
+                "options": {
+                  "applyAtProcessCreation": true,
+                  "applyAtShellIntegration": false,
+                  "applyToExtensionHost": false
+                }
+              }
+            ]
+          ],
+          "description": [
+            [
+              "",
+              {
+                "description": "Enables use of [no-config debugging](https://github.com/microsoft/vscode-python-debugger/wiki/No%E2%80%90Config-Debugging), `debugpy <script.py>`, in the terminal."
+              }
+            ]
+          ]
+        },
+        {
+          "extensionIdentifier": "ms-python.python",
+          "collection": [
+            [
+              "PYTHONSTARTUP",
+              {
+                "variable": "PYTHONSTARTUP",
+                "value": "c:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\User\\workspaceStorage\\b096a0cb70b9f3ed2c84e12de697ff26\\ms-python.python\\pythonrc.py",
+                "type": 1,
+                "options": {
+                  "applyAtProcessCreation": true,
+                  "applyAtShellIntegration": false,
+                  "applyToExtensionHost": false
+                }
+              }
+            ],
+            [
+              "PYTHON_BASIC_REPL",
+              {
+                "variable": "PYTHON_BASIC_REPL",
+                "value": "1",
+                "type": 1,
+                "options": {
+                  "applyAtProcessCreation": true,
+                  "applyAtShellIntegration": false,
+                  "applyToExtensionHost": false
+                }
+              }
+            ]
+          ],
+          "description": [
+            [
+              "",
+              {
+                "description": "Enables `python.terminal.shellIntegration.enabled` by modifying `PYTHONSTARTUP` and `PYTHON_BASIC_REPL`"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terminal.integrated.layoutInfo",
+      "raw_value_base64": "{\"workspaceId\":\"b096a0cb70b9f3ed2c84e12de697ff26\",\"tabs\":[{\"isActive\":true,\"activePersistentProcessId\":30,\"terminals\":[{\"relativeSize\":1,\"terminal\":30}]}],\"background\":[]}",
+      "decoded_value": {
+        "workspaceId": "b096a0cb70b9f3ed2c84e12de697ff26",
+        "tabs": [
+          {
+            "isActive": true,
+            "activePersistentProcessId": 30,
+            "terminals": [
+              {
+                "relativeSize": 1,
+                "terminal": 30
+              }
+            ]
+          }
+        ],
+        "background": []
+      }
+    },
+    {
+      "key": "terminal.numberOfVisibleViews",
+      "raw_value_base64": "1",
+      "decoded_value": "1"
+    },
+    {
+      "key": "trae.workbench.logsHome",
+      "raw_value_base64": "c:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\logs\\20260422T142818",
+      "decoded_value": "c:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\logs\\20260422T142818"
+    },
+    {
+      "key": "vscode.git",
+      "raw_value_base64": "{\"closedRepositories\":[]}",
+      "decoded_value": {
+        "closedRepositories": []
+      }
+    },
+    {
+      "key": "workbench.activity.viewletsWorkspaceState",
+      "raw_value_base64": "[{\"id\":\"workbench.view.explorer\",\"visible\":true},{\"id\":\"workbench.view.search\",\"visible\":true},{\"id\":\"workbench.view.scm\",\"visible\":true},{\"id\":\"workbench.view.extensions\",\"visible\":true},{\"id\":\"workbench.view.chat.sessions\",\"visible\":false},{\"id\":\"workbench.view.extension.test\",\"visible\":true},{\"id\":\"workbench.view.extension.references-view\",\"visible\":false},{\"id\":\"workbench.view.extension.python\",\"visible\":false},{\"id\":\"workbench.view.extension.rustSyntaxTreeContainer\",\"visible\":false},{\"id\":\"workbench.view.debug\",\"visible\":true},{\"id\":\"workbench.view.trae.remote\",\"visible\":true},{\"id\":\"workbench.view.remote\",\"visible\":false}]",
+      "decoded_value": [
+        {
+          "id": "workbench.view.explorer",
+          "visible": true
+        },
+        {
+          "id": "workbench.view.search",
+          "visible": true
+        },
+        {
+          "id": "workbench.view.scm",
+          "visible": true
+        },
+        {
+          "id": "workbench.view.extensions",
+          "visible": true
+        },
+        {
+          "id": "workbench.view.chat.sessions",
+          "visible": false
+        },
+        {
+          "id": "workbench.view.extension.test",
+          "visible": true
+        },
+        {
+          "id": "workbench.view.extension.references-view",
+          "visible": false
+        },
+        {
+          "id": "workbench.view.extension.python",
+          "visible": false
+        },
+        {
+          "id": "workbench.view.extension.rustSyntaxTreeContainer",
+          "visible": false
+        },
+        {
+          "id": "workbench.view.debug",
+          "visible": true
+        },
+        {
+          "id": "workbench.view.trae.remote",
+          "visible": true
+        },
+        {
+          "id": "workbench.view.remote",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "key": "workbench.auxiliarybar.activepanelid",
+      "raw_value_base64": "workbench.panel.icube.aiChatSidebar",
+      "decoded_value": "workbench.panel.icube.aiChatSidebar"
+    },
+    {
+      "key": "workbench.auxiliarybar.viewContainersWorkspaceState",
+      "raw_value_base64": "[]",
+      "decoded_value": "[]"
+    },
+    {
+      "key": "workbench.compositebar.builtinPanelWorkStatus",
+      "raw_value_base64": "WORK_STATUS_GENERATING",
+      "decoded_value": "WORK_STATUS_GENERATING"
+    },
+    {
+      "key": "workbench.editor.languageDetectionOpenedLanguages.workspace",
+      "raw_value_base64": "[[\"plaintext\",true],[\"markdown\",true],[\"json\",true]]",
+      "decoded_value": [
+        [
+          "plaintext",
+          true
+        ],
+        [
+          "markdown",
+          true
+        ],
+        [
+          "json",
+          true
+        ]
+      ]
+    },
+    {
+      "key": "workbench.explorer.treeViewState",
+      "raw_value_base64": "{\"focus\":[\"file:///c%3A/project/yimia/coding/project::file:///c%3A/project/yimia/coding/project/latest_session_ids.json\"],\"selection\":[\"file:///c%3A/project/yimia/coding/project::file:///c%3A/project/yimia/coding/project/latest_session_ids.json\"],\"expanded\":[\"file:///c%3A/project/yimia/coding/project::file:///c%3A/project/yimia/coding/project/.trae\",\"file:///c%3A/project/yimia/coding/project::file:///c%3A/project/yimia/coding/project/.trae/rules\"],\"scrollTop\":0}",
+      "decoded_value": {
+        "focus": [
+          "file:///c%3A/project/yimia/coding/project::file:///c%3A/project/yimia/coding/project/latest_session_ids.json"
+        ],
+        "selection": [
+          "file:///c%3A/project/yimia/coding/project::file:///c%3A/project/yimia/coding/project/latest_session_ids.json"
+        ],
+        "expanded": [
+          "file:///c%3A/project/yimia/coding/project::file:///c%3A/project/yimia/coding/project/.trae",
+          "file:///c%3A/project/yimia/coding/project::file:///c%3A/project/yimia/coding/project/.trae/rules"
+        ],
+        "scrollTop": 0
+      }
+    },
+    {
+      "key": "workbench.explorer.views.state",
+      "raw_value_base64": "{\"outline\":{\"collapsed\":true,\"isHidden\":true,\"size\":22},\"timeline\":{\"collapsed\":true,\"isHidden\":true,\"size\":22},\"workbench.explorer.openEditorsView\":{\"collapsed\":false,\"isHidden\":true},\"workbench.explorer.fileView\":{\"collapsed\":false,\"isHidden\":true,\"size\":717},\"npm\":{\"collapsed\":true,\"isHidden\":true},\"rustDependencies\":{\"collapsed\":true,\"isHidden\":true}}",
+      "decoded_value": {
+        "outline": {
+          "collapsed": true,
+          "isHidden": true,
+          "size": 22
+        },
+        "timeline": {
+          "collapsed": true,
+          "isHidden": true,
+          "size": 22
+        },
+        "workbench.explorer.openEditorsView": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.explorer.fileView": {
+          "collapsed": false,
+          "isHidden": true,
+          "size": 717
+        },
+        "npm": {
+          "collapsed": true,
+          "isHidden": true
+        },
+        "rustDependencies": {
+          "collapsed": true,
+          "isHidden": true
+        }
+      }
+    },
+    {
+      "key": "workbench.icubeSoloModeAI.followAIStatus",
+      "raw_value_base64": "false",
+      "decoded_value": "false"
+    },
+    {
+      "key": "workbench.panel.icube.aiChatSidebar",
+      "raw_value_base64": "{\"workbench.panel.chat.view.ai-chat\":{\"collapsed\":false,\"isHidden\":true,\"size\":854}}",
+      "decoded_value": {
+        "workbench.panel.chat.view.ai-chat": {
+          "collapsed": false,
+          "isHidden": true,
+          "size": 854
+        }
+      }
+    },
+    {
+      "key": "workbench.panel.icube.aiChatSidebar.numberOfVisibleViews",
+      "raw_value_base64": "1",
+      "decoded_value": "1"
+    },
+    {
+      "key": "workbench.panel.markers",
+      "raw_value_base64": "{\"workbench.panel.markers.view\":{\"collapsed\":false,\"isHidden\":true}}",
+      "decoded_value": {
+        "workbench.panel.markers.view": {
+          "collapsed": false,
+          "isHidden": true
+        }
+      }
+    },
+    {
+      "key": "workbench.panel.output",
+      "raw_value_base64": "{\"workbench.panel.output\":{\"collapsed\":false,\"isHidden\":true}}",
+      "decoded_value": {
+        "workbench.panel.output": {
+          "collapsed": false,
+          "isHidden": true
+        }
+      }
+    },
+    {
+      "key": "workbench.panel.repl",
+      "raw_value_base64": "{\"workbench.panel.repl.view\":{\"collapsed\":false,\"isHidden\":true}}",
+      "decoded_value": {
+        "workbench.panel.repl.view": {
+          "collapsed": false,
+          "isHidden": true
+        }
+      }
+    },
+    {
+      "key": "workbench.panel.viewContainersWorkspaceState",
+      "raw_value_base64": "[{\"id\":\"icube-modules-desktop-webview-exception\",\"visible\":false},{\"id\":\"workbench.panel.markers\",\"visible\":true},{\"id\":\"workbench.panel.output\",\"visible\":true},{\"id\":\"workbench.panel.repl\",\"visible\":true},{\"id\":\"terminal\",\"visible\":true},{\"id\":\"workbench.panel.testResults\",\"visible\":false},{\"id\":\"~remote.forwardedPortsContainer\",\"visible\":false},{\"id\":\"workbench.view.extension.dsl-agent-logs\",\"visible\":false},{\"id\":\"workbench.view.extension.icube-devtool-ports\",\"visible\":false},{\"id\":\"refactorPreview\",\"visible\":false}]",
+      "decoded_value": [
+        {
+          "id": "icube-modules-desktop-webview-exception",
+          "visible": false
+        },
+        {
+          "id": "workbench.panel.markers",
+          "visible": true
+        },
+        {
+          "id": "workbench.panel.output",
+          "visible": true
+        },
+        {
+          "id": "workbench.panel.repl",
+          "visible": true
+        },
+        {
+          "id": "terminal",
+          "visible": true
+        },
+        {
+          "id": "workbench.panel.testResults",
+          "visible": false
+        },
+        {
+          "id": "~remote.forwardedPortsContainer",
+          "visible": false
+        },
+        {
+          "id": "workbench.view.extension.dsl-agent-logs",
+          "visible": false
+        },
+        {
+          "id": "workbench.view.extension.icube-devtool-ports",
+          "visible": false
+        },
+        {
+          "id": "refactorPreview",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "key": "workbench.scm.views.state",
+      "raw_value_base64": "{\"workbench.scm\":{\"collapsed\":false,\"isHidden\":true},\"workbench.scm.repositories\":{\"collapsed\":false,\"isHidden\":true},\"workbench.scm.agentReview\":{\"collapsed\":false,\"isHidden\":true},\"workbench.scm.history\":{\"collapsed\":false,\"isHidden\":true}}",
+      "decoded_value": {
+        "workbench.scm": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.scm.repositories": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.scm.agentReview": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.scm.history": {
+          "collapsed": false,
+          "isHidden": true
+        }
+      }
+    },
+    {
+      "key": "workbench.sidebar.activeviewletid",
+      "raw_value_base64": "workbench.view.extensions",
+      "decoded_value": "workbench.view.extensions"
+    },
+    {
+      "key": "workbench.view.debug.state",
+      "raw_value_base64": "{\"workbench.debug.welcome\":{\"collapsed\":false,\"isHidden\":true},\"workbench.debug.variablesView\":{\"collapsed\":false,\"isHidden\":true},\"workbench.debug.watchExpressionsView\":{\"collapsed\":false,\"isHidden\":true},\"workbench.debug.callStackView\":{\"collapsed\":false,\"isHidden\":true},\"workbench.debug.loadedScriptsView\":{\"collapsed\":true,\"isHidden\":true},\"workbench.debug.breakPointsView\":{\"collapsed\":false,\"isHidden\":true},\"jsBrowserBreakpoints\":{\"collapsed\":true,\"isHidden\":true},\"jsExcludedCallers\":{\"collapsed\":true,\"isHidden\":true},\"jsDebugNetworkTree\":{\"collapsed\":true,\"isHidden\":true}}",
+      "decoded_value": {
+        "workbench.debug.welcome": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.debug.variablesView": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.debug.watchExpressionsView": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.debug.callStackView": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.debug.loadedScriptsView": {
+          "collapsed": true,
+          "isHidden": true
+        },
+        "workbench.debug.breakPointsView": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "jsBrowserBreakpoints": {
+          "collapsed": true,
+          "isHidden": true
+        },
+        "jsExcludedCallers": {
+          "collapsed": true,
+          "isHidden": true
+        },
+        "jsDebugNetworkTree": {
+          "collapsed": true,
+          "isHidden": true
+        }
+      }
+    },
+    {
+      "key": "workbench.view.explorer.numberOfVisibleViews",
+      "raw_value_base64": "3",
+      "decoded_value": "3"
+    },
+    {
+      "key": "workbench.view.extension.test.state",
+      "raw_value_base64": "{\"workbench.view.testing\":{\"collapsed\":false,\"isHidden\":true},\"workbench.view.testCoverage\":{\"collapsed\":false,\"isHidden\":true}}",
+      "decoded_value": {
+        "workbench.view.testing": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.view.testCoverage": {
+          "collapsed": false,
+          "isHidden": true
+        }
+      }
+    },
+    {
+      "key": "workbench.view.extensions.numberOfVisibleViews",
+      "raw_value_base64": "1",
+      "decoded_value": "1"
+    },
+    {
+      "key": "workbench.view.extensions.state",
+      "raw_value_base64": "{\"workbench.views.extensions.marketplaceAccess\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.installed\":{\"collapsed\":false,\"isHidden\":true,\"size\":698},\"workbench.views.extensions.searchOutdated\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.workspaceRecommendations\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.popular\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.searchRecentlyUpdated\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.otherRecommendations\":{\"collapsed\":false,\"isHidden\":true},\"extensions.recommendedList\":{\"collapsed\":true,\"isHidden\":true,\"size\":22},\"workbench.views.extensions.enabled\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.disabled\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.marketplace\":{\"collapsed\":false,\"isHidden\":true,\"size\":720},\"workbench.views.extensions.searchInstalled\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.searchEnabled\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.searchDisabled\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.searchBuiltin\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.searchWorkspaceUnsupported\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.builtinFeatureExtensions\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.builtinThemeExtensions\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.builtinProgrammingLanguageExtensions\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.untrustedUnsupportedExtensions\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.untrustedPartiallySupportedExtensions\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.virtualUnsupportedExtensions\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.virtualPartiallySupportedExtensions\":{\"collapsed\":false,\"isHidden\":true},\"workbench.views.extensions.deprecatedExtensions\":{\"collapsed\":false,\"isHidden\":true}}",
+      "decoded_value": {
+        "workbench.views.extensions.marketplaceAccess": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.installed": {
+          "collapsed": false,
+          "isHidden": true,
+          "size": 698
+        },
+        "workbench.views.extensions.searchOutdated": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.workspaceRecommendations": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.popular": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.searchRecentlyUpdated": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.otherRecommendations": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "extensions.recommendedList": {
+          "collapsed": true,
+          "isHidden": true,
+          "size": 22
+        },
+        "workbench.views.extensions.enabled": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.disabled": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.marketplace": {
+          "collapsed": false,
+          "isHidden": true,
+          "size": 720
+        },
+        "workbench.views.extensions.searchInstalled": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.searchEnabled": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.searchDisabled": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.searchBuiltin": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.searchWorkspaceUnsupported": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.builtinFeatureExtensions": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.builtinThemeExtensions": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.builtinProgrammingLanguageExtensions": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.untrustedUnsupportedExtensions": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.untrustedPartiallySupportedExtensions": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.virtualUnsupportedExtensions": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.virtualPartiallySupportedExtensions": {
+          "collapsed": false,
+          "isHidden": true
+        },
+        "workbench.views.extensions.deprecatedExtensions": {
+          "collapsed": false,
+          "isHidden": true
+        }
+      }
+    },
+    {
+      "key": "workbench.view.search.state",
+      "raw_value_base64": "{\"workbench.view.search\":{\"collapsed\":false,\"isHidden\":true}}",
+      "decoded_value": {
+        "workbench.view.search": {
+          "collapsed": false,
+          "isHidden": true
+        }
+      }
+    },
+    {
+      "key": "workbench.view.trae.remote.state",
+      "raw_value_base64": "{\"sshTraeHosts\":{\"collapsed\":false,\"isHidden\":false},\"wslTraeTargets\":{\"collapsed\":false,\"isHidden\":false}}",
+      "decoded_value": {
+        "sshTraeHosts": {
+          "collapsed": false,
+          "isHidden": false
+        },
+        "wslTraeTargets": {
+          "collapsed": false,
+          "isHidden": false
+        }
+      }
+    }
+  ]
+}
