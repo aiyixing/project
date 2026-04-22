@@ -1,0 +1,57 @@
+{
+  "extract_time": "2026-04-23 06:45:51",
+  "source_file": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000170.log",
+  "source_file_mtime": "2026-04-23 06:45:35",
+  "total_records": 45,
+  "unique_sessions": 4,
+  "sessions": [
+    {
+      "raw_json": "{\"sessionId\":\"eb4edd38-ae71-4a36-99cc-d4b89f91a013\",\"timestamp\":1776897850094}",
+      "parsed_data": {
+        "sessionId": "eb4edd38-ae71-4a36-99cc-d4b89f91a013",
+        "timestamp": 1776897850094
+      },
+      "session_id": "eb4edd38-ae71-4a36-99cc-d4b89f91a013",
+      "timestamp": 1776897850094,
+      "datetime": "2026-04-23 06:44:10",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000170.log",
+      "context_type": "full_json"
+    },
+    {
+      "raw_json": "{\"sessionId\":\"92bddd94-9bb3-48b2-a923-e76fbe56569b\",\"timestamp\":1776897850072}",
+      "parsed_data": {
+        "sessionId": "92bddd94-9bb3-48b2-a923-e76fbe56569b",
+        "timestamp": 1776897850072
+      },
+      "session_id": "92bddd94-9bb3-48b2-a923-e76fbe56569b",
+      "timestamp": 1776897850072,
+      "datetime": "2026-04-23 06:44:10",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000170.log",
+      "context_type": "full_json"
+    },
+    {
+      "raw_json": "{\"sessionId\":\"24b438b6-b319-4915-9f34-fb6c3cad45b2\",\"timestamp\":1776897850051}",
+      "parsed_data": {
+        "sessionId": "24b438b6-b319-4915-9f34-fb6c3cad45b2",
+        "timestamp": 1776897850051
+      },
+      "session_id": "24b438b6-b319-4915-9f34-fb6c3cad45b2",
+      "timestamp": 1776897850051,
+      "datetime": "2026-04-23 06:44:10",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000170.log",
+      "context_type": "full_json"
+    },
+    {
+      "raw_json": "{\"sessionId\":\"78413f75-85ba-49c6-88f3-d94a471210be\",\"timestamp\":1776897577310}",
+      "parsed_data": {
+        "sessionId": "78413f75-85ba-49c6-88f3-d94a471210be",
+        "timestamp": 1776897577310
+      },
+      "session_id": "78413f75-85ba-49c6-88f3-d94a471210be",
+      "timestamp": 1776897577310,
+      "datetime": "2026-04-23 06:39:37",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000170.log",
+      "context_type": "full_json"
+    }
+  ]
+}
