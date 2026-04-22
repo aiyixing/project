@@ -1,0 +1,1028 @@
+{
+  "extract_time": "2026-04-23 06:37:34",
+  "total_records": 1165,
+  "unique_sessions": 143,
+  "files_analyzed": [
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000168.log",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Local Storage\\leveldb\\000280.log",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Local Storage\\leveldb\\000281.ldb",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Local Storage\\leveldb\\000279.ldb",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000169.ldb",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000167.ldb",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Local Storage\\leveldb\\000277.ldb",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Local Storage\\leveldb\\000017.log",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Local Storage\\leveldb\\000019.ldb",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Local Storage\\leveldb\\000005.ldb",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Service Worker\\Database\\000003.log",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\shared_proto_db\\000003.log",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\shared_proto_db\\metadata\\000003.log",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\shared_proto_db\\000003.log",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\shared_proto_db\\metadata\\000003.log",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000005.ldb",
+    "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Local Storage\\leveldb\\000005.ldb"
+  ],
+  "sessions": [
+    {
+      "session_id": "28103594-8299-41b1-b920-66049d475389",
+      "timestamp": 1776896967409,
+      "datetime": "2026-04-23 06:29:27",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000168.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "78413f75-85ba-49c6-88f3-d94a471210be",
+      "timestamp": 1776894654095,
+      "datetime": "2026-04-23 05:50:54",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000168.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "dd7361ce-5533-4802-8eb8-1e6ea2b914ec",
+      "timestamp": 1776893378932,
+      "datetime": "2026-04-23 05:29:38",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000168.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "d799230f-ef03-4621-8c2c-12ed3b8a9107",
+      "timestamp": 1776891578930,
+      "datetime": "2026-04-23 04:59:38",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000168.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "008137fb-3729-4771-8a61-d135d472c98b",
+      "timestamp": 1776889778929,
+      "datetime": "2026-04-23 04:29:38",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000168.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "7e0baf0f-752e-4b69-a96f-0bb35589876c",
+      "timestamp": 1776887978929,
+      "datetime": "2026-04-23 03:59:38",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000168.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "eb4edd38-ae71-4a36-99cc-d4b89f91a013",
+      "timestamp": 1776887902214,
+      "datetime": "2026-04-23 03:58:22",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000168.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "24b438b6-b319-4915-9f34-fb6c3cad45b2",
+      "timestamp": 1776887902184,
+      "datetime": "2026-04-23 03:58:22",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000168.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "92bddd94-9bb3-48b2-a923-e76fbe56569b",
+      "timestamp": 1776887902181,
+      "datetime": "2026-04-23 03:58:22",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000168.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "2abf521c-44eb-4c2c-a6cd-10a4dc17dd95",
+      "timestamp": 1776878967920,
+      "datetime": "2026-04-23 01:29:27",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000169.ldb",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "04532d76-e660-4252-96c8-4050e34fd349",
+      "timestamp": 1776775608562,
+      "datetime": "2026-04-21 20:46:48",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000167.ldb",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "15e34f84-0525-4d50-98d2-9dd2b8629354",
+      "timestamp": 1776258357479,
+      "datetime": "2026-04-15 21:05:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "4e102b41-02d8-4199-9154-717e03a830e1",
+      "timestamp": 1776256557451,
+      "datetime": "2026-04-15 20:35:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "ea5045c7-032f-49d7-857a-692de922d153",
+      "timestamp": 1776254757472,
+      "datetime": "2026-04-15 20:05:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "e5953182-5d9a-43ab-9a81-4246802372b0",
+      "timestamp": 1776252957462,
+      "datetime": "2026-04-15 19:35:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "50639094-5fcb-43fb-ad82-98572ada3e21",
+      "timestamp": 1776251157451,
+      "datetime": "2026-04-15 19:05:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "dd77af8b-6c97-4e3e-a245-422ea8ae7ec5",
+      "timestamp": 1776247557493,
+      "datetime": "2026-04-15 18:05:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "fc043f1b-0e87-421a-ac0e-a1487de66847",
+      "timestamp": 1776245757451,
+      "datetime": "2026-04-15 17:35:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "185d7d3a-e429-4fa3-8ad1-f11d1867652e",
+      "timestamp": 1776243957453,
+      "datetime": "2026-04-15 17:05:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "86599242-d7a6-4a8f-840e-6569d792d5f4",
+      "timestamp": 1776242157470,
+      "datetime": "2026-04-15 16:35:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "ed1869e3-08b8-4d5b-afe8-fa03c3831d8b",
+      "timestamp": 1776240357464,
+      "datetime": "2026-04-15 16:05:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "003cd7d9-6f17-4f46-b645-25d397fc2b4e",
+      "timestamp": 1776238557464,
+      "datetime": "2026-04-15 15:35:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "2770fe33-cb64-46d1-a86b-019b7b8bb40a",
+      "timestamp": 1776236757453,
+      "datetime": "2026-04-15 15:05:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "9c13eadc-1621-44ba-b2ea-8e1c93d39516",
+      "timestamp": 1776234957462,
+      "datetime": "2026-04-15 14:35:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "1df73e5e-740b-4041-aa6e-49b3042144a4",
+      "timestamp": 1776233157451,
+      "datetime": "2026-04-15 14:05:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "7f0ec272-1957-4021-9017-5ac23279ac58",
+      "timestamp": 1776231357458,
+      "datetime": "2026-04-15 13:35:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "890e21b9-cfb5-49fc-b2c3-462c8ad7bed6",
+      "timestamp": 1776229557458,
+      "datetime": "2026-04-15 13:05:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "a5beb039-bf12-4a56-adc4-33bebad2c730",
+      "timestamp": 1776227757462,
+      "datetime": "2026-04-15 12:35:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "5ab7ad14-5526-44f4-a19d-267c8910ee36",
+      "timestamp": 1776225957449,
+      "datetime": "2026-04-15 12:05:57",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "3397f550-72bf-42e0-972e-746dca87cc86",
+      "timestamp": 1776217912863,
+      "datetime": "2026-04-15 09:51:52",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "8c8a2861-5f6e-40c3-9714-ca6718d42575",
+      "timestamp": 1776184500774,
+      "datetime": "2026-04-15 00:35:00",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "713b3565-4899-48f7-ac50-37c9e9d41849",
+      "timestamp": 1776182700768,
+      "datetime": "2026-04-15 00:05:00",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "eef4dccc-0f7a-4aa5-b95a-4f5a4c054332",
+      "timestamp": 1776180900772,
+      "datetime": "2026-04-14 23:35:00",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "913824e5-885b-46a2-8e79-3dec69eb074b",
+      "timestamp": 1776179100798,
+      "datetime": "2026-04-14 23:05:00",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "4a84735c-86ce-4c1c-9fe8-62ffbdde1663",
+      "timestamp": 1776177300767,
+      "datetime": "2026-04-14 22:35:00",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "2f0aa34c-91e0-4a36-9072-cb3056adfac2",
+      "timestamp": 1776175500777,
+      "datetime": "2026-04-14 22:05:00",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "17fbc358-8072-419a-97cd-4d5166c19837",
+      "timestamp": 1776173700769,
+      "datetime": "2026-04-14 21:35:00",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "f1411c42-7733-40b9-a79c-9b23c014e22a",
+      "timestamp": 1776171900772,
+      "datetime": "2026-04-14 21:05:00",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "c98412f0-371f-45ca-8805-29ee6b444199",
+      "timestamp": 1776170100770,
+      "datetime": "2026-04-14 20:35:00",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "02b303fb-3ae9-4e71-984c-890d5ce763ff",
+      "timestamp": 1776168300777,
+      "datetime": "2026-04-14 20:05:00",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "0c9dc891-29ad-4d14-a7d0-efa77b4e8c35",
+      "timestamp": 1776166500761,
+      "datetime": "2026-04-14 19:35:00",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "8102d269-7d54-4dab-9234-feac4209a41b",
+      "timestamp": 1776164700622,
+      "datetime": "2026-04-14 19:05:00",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "f58ad718-9d5d-40c9-accd-27c923065f0a",
+      "timestamp": 1776162209465,
+      "datetime": "2026-04-14 18:23:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "89c00b10-da4e-400c-b9ad-b3473a9b2ccc",
+      "timestamp": 1776160409456,
+      "datetime": "2026-04-14 17:53:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "d8652973-5967-4215-aa07-33cc49ec3032",
+      "timestamp": 1776158609456,
+      "datetime": "2026-04-14 17:23:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "5d0a66d5-15b9-4989-92f9-d610d576d08b",
+      "timestamp": 1776156809454,
+      "datetime": "2026-04-14 16:53:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "becd61e1-9edf-408c-8db7-4dbe0e4982b2",
+      "timestamp": 1776152627148,
+      "datetime": "2026-04-14 15:43:47",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "25f7026a-ce66-4521-90d9-c38cf4fa8874",
+      "timestamp": 1776150827164,
+      "datetime": "2026-04-14 15:13:47",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "ad539338-7994-4cc5-a38c-91886c40419b",
+      "timestamp": 1776149027134,
+      "datetime": "2026-04-14 14:43:47",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "480e51df-f1c6-4989-9497-a2597f7d4e54",
+      "timestamp": 1776147227144,
+      "datetime": "2026-04-14 14:13:47",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "0cd97c20-d740-49cb-af7f-26d03bc7bbc3",
+      "timestamp": 1776145427128,
+      "datetime": "2026-04-14 13:43:47",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "f57a4e5c-6c3b-4d71-9bec-38c95eae6234",
+      "timestamp": 1776143627142,
+      "datetime": "2026-04-14 13:13:47",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "e8acc113-4857-47e2-8c9a-3f1fe2b99a30",
+      "timestamp": 1776141827126,
+      "datetime": "2026-04-14 12:43:47",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "84c4c35d-c3cf-407a-95e2-d59e49e22b94",
+      "timestamp": 1776140027126,
+      "datetime": "2026-04-14 12:13:47",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "f39af94b-382a-4aa9-a225-562c12d330a9",
+      "timestamp": 1776138227128,
+      "datetime": "2026-04-14 11:43:47",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "f4e373d8-fe73-41a8-a025-fbbffb8f1432",
+      "timestamp": 1776136427134,
+      "datetime": "2026-04-14 11:13:47",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "33b03782-e1dd-4e31-990f-fc71be8181b1",
+      "timestamp": 1776134261552,
+      "datetime": "2026-04-14 10:37:41",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "9a070953-e495-4654-bfa6-fe1b02becee1",
+      "timestamp": 1776129474449,
+      "datetime": "2026-04-14 09:17:54",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "ea316525-a9c6-48d2-b349-23ac9b890d06",
+      "timestamp": 1775828779776,
+      "datetime": "2026-04-10 21:46:19",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "45a09c47-7e1f-4a88-a72d-3947d126aabe",
+      "timestamp": 1775826979776,
+      "datetime": "2026-04-10 21:16:19",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "de9dd287-c0d1-415a-9439-711f87b381cd",
+      "timestamp": 1775825179784,
+      "datetime": "2026-04-10 20:46:19",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "5f1330f1-3f88-46d6-b73b-6a9e3a78e56c",
+      "timestamp": 1775823379778,
+      "datetime": "2026-04-10 20:16:19",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "b51bc881-e9da-449e-82a6-e8d6d00a0b78",
+      "timestamp": 1775821571600,
+      "datetime": "2026-04-10 19:46:11",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "04c5928e-9709-47f0-b022-2f64aef903f3",
+      "timestamp": 1775819771600,
+      "datetime": "2026-04-10 19:16:11",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "d46ba7cf-3149-4e9a-965e-c8073df31b20",
+      "timestamp": 1775817971601,
+      "datetime": "2026-04-10 18:46:11",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "85872952-7847-4016-8349-01cc17676df0",
+      "timestamp": 1775816171600,
+      "datetime": "2026-04-10 18:16:11",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "12b0caea-d372-400d-ae28-f57eafd94478",
+      "timestamp": 1775814371600,
+      "datetime": "2026-04-10 17:46:11",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "d3a99a56-dd35-4cd1-bfd5-46ab80b7ad2b",
+      "timestamp": 1775812571600,
+      "datetime": "2026-04-10 17:16:11",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "efba8494-5963-434b-ac15-070b2fa5f4d0",
+      "timestamp": 1775810771600,
+      "datetime": "2026-04-10 16:46:11",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "738a9ee1-509b-4d6f-a03c-41432b38c8fc",
+      "timestamp": 1775808971600,
+      "datetime": "2026-04-10 16:16:11",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "95b18954-6138-46d5-bf95-69dfb6d56d54",
+      "timestamp": 1775807171599,
+      "datetime": "2026-04-10 15:46:11",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "c69e2ddb-abf3-4b1e-978a-0eaf68928986",
+      "timestamp": 1775802697776,
+      "datetime": "2026-04-10 14:31:37",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "2c7722bd-fb4f-4835-bf61-0d240a1db483",
+      "timestamp": 1775800897782,
+      "datetime": "2026-04-10 14:01:37",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "307a1a2f-bf91-4be7-bb64-9f97e76ebcd7",
+      "timestamp": 1775799097786,
+      "datetime": "2026-04-10 13:31:37",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "5f1817cd-85e1-47f6-b967-f55d6d2347f5",
+      "timestamp": 1775795497825,
+      "datetime": "2026-04-10 12:31:37",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "331a0054-05db-4cea-bf0c-803b1c17d2d9",
+      "timestamp": 1775793697778,
+      "datetime": "2026-04-10 12:01:37",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "86c0f1b0-d387-4edf-8299-aed879c21647",
+      "timestamp": 1775788980429,
+      "datetime": "2026-04-10 10:43:00",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "9c4b13f1-3e71-4173-b623-5afdf0d8eee0",
+      "timestamp": 1775730618612,
+      "datetime": "2026-04-09 18:30:18",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "5b132a96-9190-4009-a0cb-17eefdfe62e8",
+      "timestamp": 1775728818619,
+      "datetime": "2026-04-09 18:00:18",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "99e0eee9-6347-4f1f-ac8d-a4eccb03b565",
+      "timestamp": 1775727018614,
+      "datetime": "2026-04-09 17:30:18",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "fd6d5a3c-ae45-4166-bcd2-18452509d77d",
+      "timestamp": 1775725218611,
+      "datetime": "2026-04-09 17:00:18",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "1f58c7e9-67b4-442c-97ce-3a107ceaf8ce",
+      "timestamp": 1775723418612,
+      "datetime": "2026-04-09 16:30:18",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "027f1d5d-67cd-4eea-8f93-c98fb74f169b",
+      "timestamp": 1775721618612,
+      "datetime": "2026-04-09 16:00:18",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "d5f20802-dd64-4a79-ba91-aee615504155",
+      "timestamp": 1775719818612,
+      "datetime": "2026-04-09 15:30:18",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "79b70ded-4339-4f11-9fa7-4884ba195c04",
+      "timestamp": 1775718018611,
+      "datetime": "2026-04-09 15:00:18",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "c788365a-f9b7-48d4-aa9b-7efd15baf9d2",
+      "timestamp": 1775716218612,
+      "datetime": "2026-04-09 14:30:18",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "7cdec9f0-5bc5-4258-bfef-2873adb51891",
+      "timestamp": 1775714418611,
+      "datetime": "2026-04-09 14:00:18",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "71bd4f0a-6880-4a3f-b704-66da8feaf1ad",
+      "timestamp": 1775712618612,
+      "datetime": "2026-04-09 13:30:18",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "84d933e7-b323-4071-b3b1-6d6d19128eec",
+      "timestamp": 1775710818611,
+      "datetime": "2026-04-09 13:00:18",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "f90f2bb3-097a-4ec7-8354-58955d972b90",
+      "timestamp": 1775709018611,
+      "datetime": "2026-04-09 12:30:18",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "db7d4d6d-63de-4d3e-b838-fba879c7f6fd",
+      "timestamp": 1775702920065,
+      "datetime": "2026-04-09 10:48:40",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "f272c171-f3c6-4b7c-af5f-d3c06f71ff18",
+      "timestamp": 1775658842837,
+      "datetime": "2026-04-08 22:34:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "c1dfb58f-2ac5-45f4-b68c-30482b84b275",
+      "timestamp": 1775657042829,
+      "datetime": "2026-04-08 22:04:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "2741d2e0-5a3e-47e7-ac71-b3e7945b8f9e",
+      "timestamp": 1775655242830,
+      "datetime": "2026-04-08 21:34:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "75826b32-d8e6-4b4f-a3c4-db00fb5c0eff",
+      "timestamp": 1775653442836,
+      "datetime": "2026-04-08 21:04:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "cbbed665-f655-42d7-b7b5-d1dad75a61f0",
+      "timestamp": 1775651642838,
+      "datetime": "2026-04-08 20:34:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "de0dc6af-d1af-48e8-aa5f-e18cd4ca98a3",
+      "timestamp": 1775649842835,
+      "datetime": "2026-04-08 20:04:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "72e316cd-b5df-4ec9-81b3-3876354a0e6b",
+      "timestamp": 1775648042828,
+      "datetime": "2026-04-08 19:34:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "d25bddeb-704b-4797-b4ba-926d03fe8153",
+      "timestamp": 1775646242831,
+      "datetime": "2026-04-08 19:04:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "44537464-a28f-44a0-b78e-e90c5832bcba",
+      "timestamp": 1775644442834,
+      "datetime": "2026-04-08 18:34:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "83db2215-2d65-42f7-971a-18086e95f5e7",
+      "timestamp": 1775642642829,
+      "datetime": "2026-04-08 18:04:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "97373d96-cc27-40ca-a638-c38ab6b76a74",
+      "timestamp": 1775640842827,
+      "datetime": "2026-04-08 17:34:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "afd81d8f-82c1-4817-96ed-f9119822e2d2",
+      "timestamp": 1775639042833,
+      "datetime": "2026-04-08 17:04:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "9932e352-0928-4c2b-ac08-75ab92cdaa86",
+      "timestamp": 1775637242832,
+      "datetime": "2026-04-08 16:34:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "ca4b6888-9999-47ad-9e53-34b9725e94ea",
+      "timestamp": 1775635442834,
+      "datetime": "2026-04-08 16:04:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "9757565a-9c0c-43cf-828f-0214d1a24ff8",
+      "timestamp": 1775633642837,
+      "datetime": "2026-04-08 15:34:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "e1c5c90d-f2e3-4ddc-821a-ff5f783e7de4",
+      "timestamp": 1775631842829,
+      "datetime": "2026-04-08 15:04:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "610dedee-ebb3-47d4-bd0c-044b72095bca",
+      "timestamp": 1775630042828,
+      "datetime": "2026-04-08 14:34:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "cdc3d819-5590-477e-8adb-dee865083756",
+      "timestamp": 1775628242826,
+      "datetime": "2026-04-08 14:04:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "8f1263a4-69ec-48a6-9747-963d1c1a6a84",
+      "timestamp": 1775626442836,
+      "datetime": "2026-04-08 13:34:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "59f00852-e1b4-4cf5-a74e-f7d63401f7f9",
+      "timestamp": 1775624642831,
+      "datetime": "2026-04-08 13:04:02",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "c762bdd2-ecb2-4f87-9e44-4fb03f36d0fb",
+      "timestamp": 1775622838825,
+      "datetime": "2026-04-08 12:33:58",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "0359bbcd-70d4-4e6f-9680-9e77a7008591",
+      "timestamp": 1775621038826,
+      "datetime": "2026-04-08 12:03:58",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "0e2d383d-5700-460c-bc06-d2bfab47c022",
+      "timestamp": 1775619238831,
+      "datetime": "2026-04-08 11:33:58",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "f643152b-a742-4f13-a81e-200a1affbf45",
+      "timestamp": 1775617438834,
+      "datetime": "2026-04-08 11:03:58",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "9d6de2be-1ecf-477c-a7ab-eb98fcf72b90",
+      "timestamp": 1775615638834,
+      "datetime": "2026-04-08 10:33:58",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "9042ccd3-d765-43e0-b79c-12b5f37fb1c2",
+      "timestamp": 1775612038045,
+      "datetime": "2026-04-08 09:33:58",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "da70477f-ba25-467b-bddc-cec4d54971f0",
+      "timestamp": 1775574989470,
+      "datetime": "2026-04-07 23:16:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "4c71ca83-b73c-4022-a4a7-e01836cb9eee",
+      "timestamp": 1775573189467,
+      "datetime": "2026-04-07 22:46:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "c5274b2c-70ed-43f0-be66-23af13089cfe",
+      "timestamp": 1775571389497,
+      "datetime": "2026-04-07 22:16:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "2156d3f1-2742-4645-8681-5fba7a5d2048",
+      "timestamp": 1775569589471,
+      "datetime": "2026-04-07 21:46:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "5dc6ef4d-4f89-445a-9e29-a3d83fdecdd3",
+      "timestamp": 1775567789470,
+      "datetime": "2026-04-07 21:16:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "2cca6c43-d030-4329-acb5-a56c87573fd6",
+      "timestamp": 1775565989467,
+      "datetime": "2026-04-07 20:46:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "41d1238d-eefd-4e73-9873-7c52c58d33c3",
+      "timestamp": 1775564189467,
+      "datetime": "2026-04-07 20:16:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "4e3e1475-3c43-4119-88d2-0ab57e1bc727",
+      "timestamp": 1775562389468,
+      "datetime": "2026-04-07 19:46:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "4c080f89-16ce-4800-82c1-e05e83748e85",
+      "timestamp": 1775560589468,
+      "datetime": "2026-04-07 19:16:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "7c0b1a2f-cb10-4868-b9b0-d01709dafb2e",
+      "timestamp": 1775558789468,
+      "datetime": "2026-04-07 18:46:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "a8d18a28-0582-4015-bdd6-6aa24fae4d66",
+      "timestamp": 1775556989478,
+      "datetime": "2026-04-07 18:16:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "7c18baaf-5685-4521-99f9-0ed6d7eabdcb",
+      "timestamp": 1775555189467,
+      "datetime": "2026-04-07 17:46:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "e9cc5ede-597f-483c-abac-df2f7b152ecb",
+      "timestamp": 1775553389468,
+      "datetime": "2026-04-07 17:16:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "3cf10c3b-ecd4-46b2-93ca-509e211ffb92",
+      "timestamp": 1775551589467,
+      "datetime": "2026-04-07 16:46:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "fbfd4548-71bc-40e0-a495-b9cf04af6411",
+      "timestamp": 1775549789477,
+      "datetime": "2026-04-07 16:16:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "d1626702-e652-4174-8fc9-4870f30c5e34",
+      "timestamp": 1775547989467,
+      "datetime": "2026-04-07 15:46:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "d573e24d-63d0-4010-941c-6d0221443b2f",
+      "timestamp": 1775546189466,
+      "datetime": "2026-04-07 15:16:29",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "4e10db30-8d6a-4f7a-88e1-834934c7c0d9",
+      "timestamp": 1775543021839,
+      "datetime": "2026-04-07 14:23:41",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "01993abf-9636-441a-b26d-97235c97d157",
+      "timestamp": 1775534695602,
+      "datetime": "2026-04-07 12:04:55",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000005.ldb",
+      "pattern": "JSON format"
+    },
+    {
+      "session_id": "1895c7bd-80ba-49b4-86cc-9d0fd6be627a",
+      "timestamp": null,
+      "datetime": "未知",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Session Storage\\000005.ldb",
+      "pattern": "UUID format"
+    },
+    {
+      "session_id": "53d46dbc-9e77-4535-a8da-9e4503dec7d0",
+      "timestamp": null,
+      "datetime": "未知",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "UUID format"
+    },
+    {
+      "session_id": "5c20d88e-077c-4123-84f5-276e786a3cc4",
+      "timestamp": null,
+      "datetime": "未知",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "UUID format"
+    },
+    {
+      "session_id": "97efedb5-481a-4721-a858-7e2332f09eef",
+      "timestamp": null,
+      "datetime": "未知",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "UUID format"
+    },
+    {
+      "session_id": "b93743ff-c2fc-4cc4-b93e-9c4627f034fc",
+      "timestamp": null,
+      "datetime": "未知",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "UUID format"
+    },
+    {
+      "session_id": "bd0a8b86-563b-4ed1-9ded-639e34f70d3e",
+      "timestamp": null,
+      "datetime": "未知",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "UUID format"
+    },
+    {
+      "session_id": "daa716b4-2fa1-4a54-9c2a-5bc71361ad18",
+      "timestamp": null,
+      "datetime": "未知",
+      "source": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\Partitions\\trae-webview\\Session Storage\\000003.log",
+      "pattern": "UUID format"
+    }
+  ]
+}

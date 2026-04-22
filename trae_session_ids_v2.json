@@ -1,0 +1,112 @@
+{
+  "extract_time": "2026-04-23 06:22:48",
+  "total_records": 613,
+  "unique_sessions": 15,
+  "sessions": [
+    {
+      "session_id": "78413f75-85ba-49c6-88f3-d94a471210be",
+      "timestamp": "1776894654095",
+      "datetime": "2026-04-23 05:50:54",
+      "source": "000168.log",
+      "pattern": "JSON format 1"
+    },
+    {
+      "session_id": "dd7361ce-5533-4802-8eb8-1e6ea2b914ec",
+      "timestamp": "1776893378932",
+      "datetime": "2026-04-23 05:29:38",
+      "source": "000168.log",
+      "pattern": "JSON format 1"
+    },
+    {
+      "session_id": "d799230f-ef03-4621-8c2c-12ed3b8a9107",
+      "timestamp": "1776891578930",
+      "datetime": "2026-04-23 04:59:38",
+      "source": "000168.log",
+      "pattern": "JSON format 1"
+    },
+    {
+      "session_id": "008137fb-3729-4771-8a61-d135d472c98b",
+      "timestamp": "1776889778929",
+      "datetime": "2026-04-23 04:29:38",
+      "source": "000168.log",
+      "pattern": "JSON format 1"
+    },
+    {
+      "session_id": "7e0baf0f-752e-4b69-a96f-0bb35589876c",
+      "timestamp": "1776887978929",
+      "datetime": "2026-04-23 03:59:38",
+      "source": "000168.log",
+      "pattern": "JSON format 1"
+    },
+    {
+      "session_id": "eb4edd38-ae71-4a36-99cc-d4b89f91a013",
+      "timestamp": "1776887902214",
+      "datetime": "2026-04-23 03:58:22",
+      "source": "000168.log",
+      "pattern": "JSON format 1"
+    },
+    {
+      "session_id": "24b438b6-b319-4915-9f34-fb6c3cad45b2",
+      "timestamp": "1776887902184",
+      "datetime": "2026-04-23 03:58:22",
+      "source": "000168.log",
+      "pattern": "JSON format 1"
+    },
+    {
+      "session_id": "92bddd94-9bb3-48b2-a923-e76fbe56569b",
+      "timestamp": "1776887902181",
+      "datetime": "2026-04-23 03:58:22",
+      "source": "000168.log",
+      "pattern": "JSON format 1"
+    },
+    {
+      "session_id": "2abf521c-44eb-4c2c-a6cd-10a4dc17dd95",
+      "timestamp": "1776878967920",
+      "datetime": "2026-04-23 01:29:27",
+      "source": "000169.ldb",
+      "pattern": "JSON format 1"
+    },
+    {
+      "session_id": "04532d76-e660-4252-96c8-4050e34fd349",
+      "timestamp": "1776775608562",
+      "datetime": "2026-04-21 20:46:48",
+      "source": "000167.ldb",
+      "pattern": "JSON format 1"
+    },
+    {
+      "session_id": "01993abf-9636-441a-b26d-97235c97d157",
+      "timestamp": "1775534695602",
+      "datetime": "2026-04-07 12:04:55",
+      "source": "000005.ldb",
+      "pattern": "JSON format 1"
+    },
+    {
+      "session_id": "1895c7bd-80ba-49b4-86cc-9d0fd6be627a",
+      "timestamp": null,
+      "datetime": "未知",
+      "source": "000005.ldb",
+      "pattern": "JSON format 2"
+    },
+    {
+      "session_id": "8793f71c-e215-4019-89d\u0005\u0014Hedc70f9694\u0005\u0014(",
+      "timestamp": null,
+      "datetime": "未知",
+      "source": "000005.ldb",
+      "pattern": "TEA session ID"
+    },
+    {
+      "session_id": "42e68206-bddb-4b0\u0005\nH87ad-5b50a\r6Hf692",
+      "timestamp": null,
+      "datetime": "未知",
+      "source": "000005.ldb",
+      "pattern": "TEA session ID"
+    },
+    {
+      "session_id": "1895c7bd-80ba-49b4\u0005\u0014�6cc-9d0fd6be627a",
+      "timestamp": null,
+      "datetime": "未知",
+      "source": "000005.ldb",
+      "pattern": "TEA session ID"
+    }
+  ]
+}
