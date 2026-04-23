@@ -1,9 +1,35 @@
 ---
 alwaysApply: true
 ---
-每次对话结束后，必须进行完整的git操作流程：本地提交 → 远程推送 → 创建PR
+每次对话结束后，必须进行完整的git操作流程：获取SESSION ID → 本地提交 → 远程推送 → 创建PR
 
 ## 完整流程
+
+### 第零阶段：获取当前对话的SESSION ID（新增步骤 - 必须在提交前执行）
+
+#### 1. 执行SESSION ID获取脚本
+- 在本地提交之前，**必须先执行** `get_current_session.py` 脚本获取当前对话的SESSION ID
+- 脚本位置：项目根目录下的 `get_current_session.py`
+- 执行命令：`python get_current_session.py`
+
+#### 2. SESSION ID的用途
+- 获取到的SESSION ID将用于：
+  - 作为PR的标题（当创建PR时）
+  - 作为提交信息的一部分（可选）
+  - 输出到对话结束的回复中
+
+#### 3. SESSION ID存储位置
+- 脚本执行后，结果会保存到 `current_session_ids.json`
+- 最新的SESSION ID格式：
+  ```
+  .344604964828025:{主会话ID}_{工作区会话ID}.{事件ID}.{相关ID}:Trae CN.T({时间})
+  ```
+
+#### 4. 获取不到SESSION ID的处理
+- 如果脚本无法获取到当前对话的SESSION ID（可能还未写入磁盘），需要：
+  - 继续执行后续的git操作流程
+  - 在回复中说明当前SESSION ID可能还未写入
+  - 提示用户可以通过TRAE界面方法获取（点击聊天片段右上角的Trae头像）
 
 ### 第一阶段：本地Git操作（原有的commit操作）
 
@@ -78,13 +104,21 @@ alwaysApply: true
 
 #### 2. 创建PR的情况
 - 如果当前分支不是默认分支，执行 `gh pr create` 创建PR
-- PR标题：`[自动PR] 对话结束时的代码变更`
+- **PR标题：必须使用获取到的SESSION ID**
 - PR内容：简要描述本次对话所做的更改
 
 #### 3. PR命令示例
 ```
-gh pr create --base main --head 当前分支名 --title "[自动PR] 对话结束时的代码变更" --body "本次对话所做的更改：\n- 更改1\n- 更改2"
+gh pr create --base main --head 当前分支名 --title "SESSION_ID" --body "本次对话所做的更改：\n- 更改1\n- 更改2"
 ```
+
+#### 4. PR标题格式（使用SESSION ID）
+- PR标题必须使用从 `get_current_session.py` 获取的完整SESSION ID
+- 完整格式示例：
+  ```
+  .344604964828025:67c05b0c4ec37c06c9bf67c9a80a5f1e_69e942b269e3880c0907ff64.69e95d0a69e3880c090801f7.69e95d0664105f2db01948e3:Trae CN.T(2026/4/23 07:43:06)
+  ```
+- 如果获取不到当前对话的SESSION ID，使用 `[自动PR] 对话结束时的代码变更` 作为临时标题
 
 ### 第五阶段：输出结果
 
@@ -178,11 +212,23 @@ gh pr create --base master --head feature-branch --title "[自动PR] 代码变�
 ```
 开始
   ↓
+第零阶段：获取SESSION ID（新增）
+  ↓
+执行 python get_current_session.py
+  ↓
+获取最新的SESSION ID
+  ↓
+保存到 current_session_ids.json
+  ↓
+第一阶段：本地Git操作
+  ↓
 检查本地仓库状态（git status）
   ↓
 如果不存在 → git init
   ↓
 本地提交（git add . → git commit）
+  ↓
+第二阶段：远程仓库操作
   ↓
 检查GitHub登录状态（gh auth status）
   ↓
@@ -198,13 +244,20 @@ gh pr create --base master --head feature-branch --title "[自动PR] 代码变�
   ↓
 配置远程仓库（git remote add origin）
   ↓
+第三阶段：远程推送
+  ↓
 推送到远程（git push -u origin master）
   ↓
-检查是否需要创建PR
+第四阶段：创建PR（如果需要）
   ↓
-如果需要 → gh pr create 创建PR
+检查是否在功能分支
+  ↓
+如果是 → 使用SESSION ID作为标题创建PR
+  ↓
+第五阶段：输出结果
   ↓
 输出结果：
+  - SESSION ID
   - 提交信息
   - 远程仓库URL
   - PR链接（如果创建了PR）
