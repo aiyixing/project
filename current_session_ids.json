@@ -1,0 +1,72 @@
+{
+  "search_time": "2026-04-23 08:42:03",
+  "total_results": 20,
+  "unique_results": 5,
+  "results": [
+    {
+      "type": "custom_format_full",
+      "main_session_id": "67c05b0c4ec37c06c9bf67c9a80a5f1e",
+      "workspace_session_id": "69e942b269e3880c0907ff64",
+      "event_id": "69e95d0a69e3880c090801f7",
+      "related_id": "69e95d0664105f2db01948e3",
+      "timestamp": "2026/4/23 07:43:06",
+      "full_match": ".344604964828025:67c05b0c4ec37c06c9bf67c9a80a5f1e_69e942b269e3880c0907ff64.69e95d0a69e3880c090801f7.69e95d0664105f2db01948e3:Trae CN.T(2026/4/23 07:43:06)",
+      "file": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\User\\workspaceStorage\\b096a0cb70b9f3ed2c84e12de697ff26\\state.vscdb",
+      "table": "ItemTable",
+      "row": 54,
+      "col": "value"
+    },
+    {
+      "type": "custom_format_full",
+      "main_session_id": "c41f254fb967a7c67bfb599de924a98d",
+      "workspace_session_id": "69e942b269e3880c0907ff64",
+      "event_id": "69e9535069e3880c09080157",
+      "related_id": "69e9534e64105f2db01948e0",
+      "timestamp": "2026/4/23 07:01:36",
+      "full_match": ".344604964828025:c41f254fb967a7c67bfb599de924a98d_69e942b269e3880c0907ff64.69e9535069e3880c09080157.69e9534e64105f2db01948e0:Trae CN.T(2026/4/23 07:01:36)",
+      "file": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\User\\workspaceStorage\\b096a0cb70b9f3ed2c84e12de697ff26\\state.vscdb",
+      "table": "ItemTable",
+      "row": 54,
+      "col": "value"
+    },
+    {
+      "type": "custom_format_full",
+      "main_session_id": "21a4cb8e1211edbc4fe4a9b3f1de6d9c",
+      "workspace_session_id": "69e942b269e3880c0907ff64",
+      "event_id": "69e94f5d69e3880c090800ee",
+      "related_id": "69e94f5c64105f2db01948dc",
+      "timestamp": "2026/4/23 06:44:45",
+      "full_match": ".344604964828025:21a4cb8e1211edbc4fe4a9b3f1de6d9c_69e942b269e3880c0907ff64.69e94f5d69e3880c090800ee.69e94f5c64105f2db01948dc:Trae CN.T(2026/4/23 06:44:45)",
+      "file": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\User\\workspaceStorage\\b096a0cb70b9f3ed2c84e12de697ff26\\state.vscdb",
+      "table": "ItemTable",
+      "row": 54,
+      "col": "value"
+    },
+    {
+      "type": "custom_format_full",
+      "main_session_id": "cfe2c5114da31c699ba67256c5f3283d",
+      "workspace_session_id": "69e942b269e3880c0907ff64",
+      "event_id": "69e94d7569e3880c090800d0",
+      "related_id": "69e94d7464105f2db01948db",
+      "timestamp": "2026/4/23 06:36:38",
+      "full_match": ".344604964828025:cfe2c5114da31c699ba67256c5f3283d_69e942b269e3880c0907ff64.69e94d7569e3880c090800d0.69e94d7464105f2db01948db:Trae CN.T(2026/4/23 06:36:38)",
+      "file": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\User\\workspaceStorage\\b096a0cb70b9f3ed2c84e12de697ff26\\state.vscdb",
+      "table": "ItemTable",
+      "row": 54,
+      "col": "value"
+    },
+    {
+      "type": "custom_format_full",
+      "main_session_id": "4f610184104c996af887588be5eab820",
+      "workspace_session_id": "69e942b269e3880c0907ff64",
+      "event_id": "69e9449b69e3880c0907ff68",
+      "related_id": "69e9449964105f2db01948cd",
+      "timestamp": "2026/4/23 05:58:51",
+      "full_match": ".344604964828025:4f610184104c996af887588be5eab820_69e942b269e3880c0907ff64.69e9449b69e3880c0907ff68.69e9449964105f2db01948cd:Trae CN.T(2026/4/23 05:58:51)",
+      "file": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\User\\workspaceStorage\\b096a0cb70b9f3ed2c84e12de697ff26\\state.vscdb",
+      "table": "ItemTable",
+      "row": 54,
+      "col": "value"
+    }
+  ]
+}
