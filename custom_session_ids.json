@@ -1,0 +1,57 @@
+[
+  {
+    "full_match": ".344604964828025:99f00715228ce7bb08b031f2db1cbf59_69e637cabce1dce20cca63ac.69e63fc7bce1dce20cca6414.69e63fc63c93674d1717b0f4:Trae",
+    "user_id": "344604964828025",
+    "main_session_id": "99f00715228ce7bb08b031f2db1cbf59",
+    "workspace_session_id": "69e637cabce1dce20cca63ac",
+    "event_id": "69e63fc7bce1dce20cca6414",
+    "related_id": "69e63fc63c93674d1717b0f4",
+    "file": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\User\\workspaceStorage\\9089eb7f9070ef78fdd4db5e8a13e76b\\state.vscdb",
+    "context": "Table: ItemTable, Row: 74, Col: value",
+    "snippet": " 'comments' created successfully\\\"\\r\\n}\\r\\nPS C:\\\\project\\\\yimia\\\\code\\\\git_pr> gitpr create-pr . \\\".344604964828025:99f00715228ce7bb08b031f2db1cbf59_69e637cabce1dce20cca63ac.69e63fc7bce1dce20cca6414.69e63fc63c93674d1717b0f4:Trae CN.T(2026/4/20 23:01:27)\\\"\\r\\n{\\r\\n  \\\"success\\\": false,\\r\\n  \\\"error\\\": \\\"GitHub API error: Not Fo"
+  },
+  {
+    "full_match": ".344604964828025:4f610184104c996af887588be5eab820_69e942b269e3880c0907ff64.69e9449b69e3880c0907ff68.69e9449964105f2db01948cd:Trae",
+    "user_id": "344604964828025",
+    "main_session_id": "4f610184104c996af887588be5eab820",
+    "workspace_session_id": "69e942b269e3880c0907ff64",
+    "event_id": "69e9449b69e3880c0907ff68",
+    "related_id": "69e9449964105f2db01948cd",
+    "file": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\User\\workspaceStorage\\b096a0cb70b9f3ed2c84e12de697ff26\\state.vscdb",
+    "context": "Table: ItemTable, Row: 54, Col: value",
+    "snippet": "a\":[]},{\"inputText\":\"能不能从TRAE的C:\\\\Users\\\\ai88\\\\AppData\\\\Local\\\\Programs\\\\Trae CN目录中找到对应的SESSIONID   .344604964828025:4f610184104c996af887588be5eab820_69e942b269e3880c0907ff64.69e9449b69e3880c0907ff68.69e9449964105f2db01948cd:Trae CN.T(2026/4/23 05:58:51)\",\"parsedQuery\":[\"能不能从TRAE的C:\\\\Users\\\\ai88\\\\AppData\\\\Local\\\\Programs\\\\Trae "
+  },
+  {
+    "full_match": ".344604964828025:cfe2c5114da31c699ba67256c5f3283d_69e942b269e3880c0907ff64.69e94d7569e3880c090800d0.69e94d7464105f2db01948db:Trae",
+    "user_id": "344604964828025",
+    "main_session_id": "cfe2c5114da31c699ba67256c5f3283d",
+    "workspace_session_id": "69e942b269e3880c0907ff64",
+    "event_id": "69e94d7569e3880c090800d0",
+    "related_id": "69e94d7464105f2db01948db",
+    "file": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\User\\workspaceStorage\\b096a0cb70b9f3ed2c84e12de697ff26\\state.vscdb",
+    "context": "Table: ItemTable, Row: 54, Col: value",
+    "snippet": "SIONID，还要显示包含这个的所有内容\",\"parsedQuery\":[\"不要只输出SESSIONID，还要显示包含这个的所有内容\"],\"multiMedia\":[]},{\"inputText\":\".344604964828025:cfe2c5114da31c699ba67256c5f3283d_69e942b269e3880c0907ff64.69e94d7569e3880c090800d0.69e94d7464105f2db01948db:Trae CN.T(2026/4/23 06:36:38)\\n.344604964828025:21a4cb8e1211edbc4fe4a9b3f1de6d9c_69e942b269e3880c0907ff6"
+  },
+  {
+    "full_match": ".344604964828025:21a4cb8e1211edbc4fe4a9b3f1de6d9c_69e942b269e3880c0907ff64.69e94f5d69e3880c090800ee.69e94f5c64105f2db01948dc:Trae",
+    "user_id": "344604964828025",
+    "main_session_id": "21a4cb8e1211edbc4fe4a9b3f1de6d9c",
+    "workspace_session_id": "69e942b269e3880c0907ff64",
+    "event_id": "69e94f5d69e3880c090800ee",
+    "related_id": "69e94f5c64105f2db01948dc",
+    "file": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\User\\workspaceStorage\\b096a0cb70b9f3ed2c84e12de697ff26\\state.vscdb",
+    "context": "Table: ItemTable, Row: 54, Col: value",
+    "snippet": "b269e3880c0907ff64.69e94d7569e3880c090800d0.69e94d7464105f2db01948db:Trae CN.T(2026/4/23 06:36:38)\\n.344604964828025:21a4cb8e1211edbc4fe4a9b3f1de6d9c_69e942b269e3880c0907ff64.69e94f5d69e3880c090800ee.69e94f5c64105f2db01948dc:Trae CN.T(2026/4/23 06:44:45)\\n\\n这2条你根据时间来推测一下。那一条跟你上次显示的那个ID有哪些关联性\",\"parsedQuery\":[\".344604964828025:cf"
+  },
+  {
+    "full_match": ".344604964828025:c41f254fb967a7c67bfb599de924a98d_69e942b269e3880c0907ff64.69e9535069e3880c09080157.69e9534e64105f2db01948e0:Trae",
+    "user_id": "344604964828025",
+    "main_session_id": "c41f254fb967a7c67bfb599de924a98d",
+    "workspace_session_id": "69e942b269e3880c0907ff64",
+    "event_id": "69e9535069e3880c09080157",
+    "related_id": "69e9534e64105f2db01948e0",
+    "file": "C:\\Users\\ai88\\AppData\\Roaming\\Trae CN\\User\\workspaceStorage\\b096a0cb70b9f3ed2c84e12de697ff26\\state.vscdb",
+    "context": "Table: ItemTable, Row: 54, Col: value",
+    "snippet": "cb70b9f3ed2c84e12de697ff26 这个文件夹就是我们现在对应的文件夹，里面的信息分析研究下。从网络搜索下最新资料\"],\"multiMedia\":[]},{\"inputText\":\".344604964828025:c41f254fb967a7c67bfb599de924a98d_69e942b269e3880c0907ff64.69e9535069e3880c09080157.69e9534e64105f2db01948e0:Trae CN.T(2026/4/23 07:01:36)\\n现在这种格式哪些字符串，能得出结论了\\n344604964828025 这个是用户ID没错的\",\"parsedQuery\":[\".34460496"
+  }
+]
