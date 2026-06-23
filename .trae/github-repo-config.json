@@ -1,11 +1,14 @@
 {
   "repo_name": "project",
-  "repo_owner": "需要配置您的GitHub用户名",
-  "repo_url": "需要配置后自动生成",
+  "repo_owner": "aiyixing",
+  "repo_url": "https://github.com/aiyixing/project",
+  "repo_clone_url": "https://github.com/aiyixing/project.git",
   "default_branch": "master",
   "auto_create_pr": false,
   "pr_base_branch": "master",
-  "created_at": "2026-04-23T08:45:00Z",
-  "updated_at": "2026-04-23T08:45:00Z",
-  "note": "请先执行 gh auth login 登录GitHub，然后配置 repo_owner 为您的GitHub用户名"
+  "repo_created_at": "2026-04-23T08:55:00Z",
+  "last_push_at": "2026-04-23T08:55:00Z",
+  "last_commit_hash": "87d827fc12988c346727b70be9de0d3ebe5b52da",
+  "status": "已创建并推送成功",
+  "note": "GitHub仓库已创建：https://github.com/aiyixing/project，远程推送成功"
 }
